@@ -1,0 +1,148 @@
+{
+  "flickr_firatuniversitesi": {
+    "status": "accessible",
+    "found_urls": 56,
+    "downloaded_ok": 35
+  },
+  "wikimedia_commons": {
+    "status": "accessible",
+    "found_titles": 0,
+    "downloaded_ok": 0
+  },
+  "vimeo": {
+    "status": "empty_or_js_gated",
+    "bytes": 7599,
+    "video_ids": []
+  },
+  "reddit": {
+    "status": "blocked_or_html",
+    "bytes": 1522
+  },
+  "tiktok": {
+    "status": "js_shell_no_public_items",
+    "bytes": 396939,
+    "covers_found": 0
+  },
+  "instagram": {
+    "status": "login_wall_302",
+    "note": "Giriş ekranına yönlendiriyor; erişim engeli aşılmadı."
+  },
+  "facebook": {
+    "status": "login_wall_302",
+    "note": "Giriş ekranına yönlendiriyor; erişim engeli aşılmadı."
+  },
+  "x_twitter": {
+    "status": "login_wall",
+    "note": "JavaScript/giriş duvarı; erişim engeli aşılmadı."
+  },
+  "elazig_bel_tr_360": {
+    "status": "cloudflare_challenge",
+    "note": "Cloudflare doğrulaması; atlanmadı."
+  },
+  "yandex_maps_org_pages": {
+    "status": "captcha_gated",
+    "note": "Doğrudan org sayfalarında CAPTCHA; bunun yerine Yandex uydu tile sunucusu (EPSG:3395) ve arama indeksli avatars.mds.yandex.net görselleri kullanıldı."
+  },
+  "kartaview": {
+    "status": "ssl_or_404",
+    "note": "Eski/yeni API uç noktası yanıt vermedi."
+  },
+  "mapillary": {
+    "status": "http_403",
+    "note": "API token gerekiyor."
+  },
+  "panoramax": {
+    "status": "no_coverage",
+    "note": "Elazığ bbox içinde 0 görüntü döndü."
+  },
+  "internet_archive": {
+    "status": "accessible",
+    "count": 22,
+    "sample_items": [
+      {
+        "identifier": "fav-yusufkarginoglu",
+        "mediatype": "collection",
+        "title": "Fırat Üniversitesi Bisiklet Topluluğu Favorites"
+      },
+      {
+        "identifier": "UndeterminedManuscripts.in.Turkey_NEWEST",
+        "mediatype": "texts",
+        "title": "UndeterminedManuscripts.in.Turkey_NEWEST"
+      },
+      {
+        "identifier": "04MuzikMacera",
+        "mediatype": "texts",
+        "title": "Müzik&Macera 4. Sayı",
+        "year": 2019
+      },
+      {
+        "identifier": "etd-catalog-openaccess-firat-edu-tr",
+        "mediatype": "data",
+        "title": "Repository catalog of Fırat University Institutional Open Archive (Fırat Üniversitesi Kurumsal Açık Arşiv)"
+      },
+      {
+        "identifier": "1996-newrozu-onbinler-alanlarda",
+        "mediatype": "image",
+        "title": "1996 Newrozu: Onbinler alanlarda",
+        "year": 1996
+      },
+      {
+        "identifier": "arzu-cetinkaya-rusyanin-ortadoguya-yonelik-dini-politikalarinda-misyoner-kurumlari-1840-1917",
+        "mediatype": "texts",
+        "title": "Arzu Çetinkaya - Rusya’nın Ortadoğu’ya Yönelik Dini Politikalarında Misyoner Kurumları (1840 1917)"
+      },
+      {
+        "identifier": "05muzikmacera",
+        "mediatype": "texts",
+        "title": "Müzik&Macera 5. Sayı",
+        "year": 2019
+      },
+      {
+        "identifier": "01MuzikMacera",
+        "mediatype": "texts",
+        "title": "Müzik&Macera 1. Sayı",
+        "year": 2019
+      },
+      {
+        "identifier": "Hanbalite.Manuscripts.in.Turkey_NEWEST",
+        "mediatype": "texts",
+        "title": "Hanbalite.Manuscripts.in.Turkey_NEWEST"
+      },
+      {
+        "identifier": "newroz-1996",
+        "mediatype": "image",
+        "title": "Newroz 1996",
+        "year": 1996
+      },
+      {
+        "identifier": "congenital-pseudoarthrosis-of-the-tibia-case-reports",
+        "mediatype": "texts",
+        "title": "Congenital Pseudoarthrosis of the Tibia: Case Reports",
+        "year": 2015
+      },
+      {
+        "identifier": "fubit-etkinlik-haber-001",
+        "mediatype": "texts",
+        "title": "FÜBİT Etkinlik Haber Sayı:1",
+        "year": 2019
+      },
+      {
+        "identifier": "03MuzikMacera",
+        "mediatype": "texts",
+        "title": "Müzik&Macera 3. Sayı",
+        "year": 2019
+      },
+      {
+        "identifier": "Malikite.Manuscripts.in.Turkey_NEWEST",
+        "mediatype": "texts",
+        "title": "Malikite.Manuscripts.in.Turkey_NEWEST"
+      },
+      {
+        "identifier": "02MuzikMacera",
+        "mediatype": "texts",
+        "title": "Müzik& Macera 2. Sayı",
+        "year": 2019
+      }
+    ]
+  }
+}

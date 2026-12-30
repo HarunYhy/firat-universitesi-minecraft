@@ -1,0 +1,27 @@
+{
+  "layer_id": "bing_aerial_z17",
+  "projection": "EPSG:3857",
+  "zoom": 17,
+  "x0": 79798,
+  "y0": 50239,
+  "x1": 79811,
+  "y1": 50247,
+  "bbox_req": {
+    "lat_s": 38.6705,
+    "lon_w": 39.172,
+    "lat_n": 38.6865,
+    "lon_e": 39.2085
+  },
+  "width": 3584,
+  "height": 2304,
+  "tiles_ok": 126,
+  "tiles_total": 126,
+  "file_size_bytes": 3256583,
+  "local_file": "reference_data/maps/bing_aerial_z17.jpg",
+  "tile_bounds_ll": {
+    "lat_top": 38.68765367826169,
+    "lat_bot": 38.668356101515066,
+    "lon_left": 39.1717529296875,
+    "lon_right": 39.210205078125
+  }
+}

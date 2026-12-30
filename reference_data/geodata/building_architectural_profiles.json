@@ -1,0 +1,991 @@
+{
+  "generated_at": "2026-12-30",
+  "version": "v3",
+  "description": "Fotoğraf, video karesi, storyboard ve Google Hybrid z=18 doğrulamalarına dayalı Fırat Üniversitesi yapısal mimari profilleri.",
+  "total_profiles": 32,
+  "profiles": [
+    {
+      "landmark_group_id": "rektorluk_binasi",
+      "name": "Rektörlük Binası",
+      "scene_building_ids": [
+        "ms_494"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.677797,
+      "lon": 39.201704,
+      "mc_x": 1447,
+      "mc_y": 75,
+      "mc_z": 117,
+      "official_area_m2": 4092,
+      "observed_facade_materials_and_colors": "Krem taş kaplama, bordo giriş portali ve geniş pencereli klasik simetrik cephe",
+      "observed_roof_style": "Kırmızı kırma kiremit çatı",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "Simetrik tören meydanı",
+        "Bayrak direkleri",
+        "Bordo anıtsal giriş"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_38"
+      ],
+      "video_frame_ids": [
+        "FU_VID_26"
+      ],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "bilgi_islem_daire",
+      "name": "Bilgi İşlem & Daire Başkanlıkları",
+      "scene_building_ids": [
+        "ms_1437"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.677707,
+      "lon": 39.203008,
+      "mc_x": 1617,
+      "mc_y": 75,
+      "mc_z": 132,
+      "official_area_m2": 5800,
+      "observed_facade_materials_and_colors": "Krem/gri modern idari cephe, koyu cam şeritler",
+      "observed_roof_style": "Düz / düşük eğimli metal çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "Rektörlük doğusunda uzun dikdörtgen blok"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_38"
+      ],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "insani_sosyal_fen",
+      "name": "Fen-Edebiyat & İnsani ve Sosyal Bilimler Fakültesi",
+      "scene_building_ids": [
+        "ms_155",
+        "ms_439"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.681235,
+      "lon": 39.202715,
+      "mc_x": 1580,
+      "mc_y": 84,
+      "mc_z": -457,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem sıva, gri çerçeveli pencereler, iç avlu açıklıkları",
+      "observed_roof_style": "Kahverengi/gri kırma çatı",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "Kültür Park ve amfitiyatro ile doğrudan bağlantılı",
+        "Bölüm kütüphanesi ve geniş koridorlar",
+        "Kuzey (#89) ve Güney (#142) ikiz kompleks"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_26",
+        "FU_PHOTO_28",
+        "FU_PHOTO_29",
+        "FU_PHOTO_30",
+        "FU_PHOTO_31",
+        "FU_PHOTO_32",
+        "FU_PHOTO_33",
+        "FU_PHOTO_34",
+        "FU_PHOTO_35",
+        "FU_PHOTO_36",
+        "FU_PHOTO_37",
+        "FU_PHOTO_40"
+      ],
+      "video_frame_ids": [
+        "FU_VID_08",
+        "FU_VID_09",
+        "FU_VID_10",
+        "FU_VID_11",
+        "FU_VID_23",
+        "FU_VID_27",
+        "FU_VID_28"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_00.jpg",
+        "reference_data/video_storyboards/rektorluk_2017_drone_6Uv2BcxQrog_sb_00.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "sosyal_bilimler_enst",
+      "name": "Sosyal Bilimler Enstitüsü",
+      "scene_building_ids": [
+        "osm_1396716480",
+        "ms_1480"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.680509,
+      "lon": 39.200497,
+      "mc_x": 1290,
+      "mc_y": 82,
+      "mc_z": -336,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem/açık gri akademik cephe",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "Enstitü ana blok (#36) ve FÜBAP arası ek blok (#335)"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "fubap_adli_bilisim",
+      "name": "FÜBAP & Adli Bilişim Mühendisliği (Dumanlı's Lab)",
+      "scene_building_ids": [
+        "osm_1396716482"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.679978,
+      "lon": 39.200435,
+      "mc_x": 1282,
+      "mc_y": 80,
+      "mc_z": -247,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem/beyaz betonarme araştırma bloğu",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "Batı kanadı Adli Bilişim Müh.",
+        "FÜBAP araştırma birimi"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "enformatik_birimi",
+      "name": "Fırat Üniversitesi Enformatik Birimi",
+      "scene_building_ids": [
+        "ms_1198"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.679587,
+      "lon": 39.200435,
+      "mc_x": 1282,
+      "mc_y": 79,
+      "mc_z": -182,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem akademik cephe",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "Veteriner Fak. kuzeyinde konumlanır (#278)"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "sosyal_tesis",
+      "name": "Fırat Üniversitesi Sosyal Tesis",
+      "scene_building_ids": [
+        "ms_1177"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.679542,
+      "lon": 39.200841,
+      "mc_x": 1335,
+      "mc_y": 79,
+      "mc_z": -174,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem sıva, geniş cam cepheli yemek/dinlenme alanı",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 2,
+      "notable_architectural_features": [
+        "Enformatik Birimi doğusunda aileye uygun sosyal tesis (#275)"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "veteriner_fakultesi",
+      "name": "Veteriner Fakültesi & Hayvan Anatomi Müzesi",
+      "scene_building_ids": [
+        "ms_537"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.679262,
+      "lon": 39.200548,
+      "mc_x": 1297,
+      "mc_y": 78,
+      "mc_z": -127,
+      "official_area_m2": 23623,
+      "observed_facade_materials_and_colors": "Krem/beyaz sıva, kırmızı/kahve vurgulu fakülte cephesi",
+      "observed_roof_style": "Kiremit kırma çatı",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "Geniş şerit pencereli Hayvan Anatomi Müzesi",
+        "Yeşil platformlu iskelet vitrinleri"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_10",
+        "FU_PHOTO_38"
+      ],
+      "video_frame_ids": [
+        "FU_VID_33"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_00.jpg",
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_01.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "rektorluk_lojmanlari",
+      "name": "Rektörlük Lojmanları ve Batı Ticari Blok",
+      "scene_building_ids": [
+        "osm_1353144277",
+        "osm_1353144278",
+        "osm_1353144279",
+        "osm_1353144280",
+        "osm_1353144281",
+        "osm_1353144282",
+        "osm_1353144283"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.681984,
+      "lon": 39.198637,
+      "mc_x": 1048,
+      "mc_y": 87,
+      "mc_z": -582,
+      "official_area_m2": 21970,
+      "observed_facade_materials_and_colors": "Krem/pastel boyalı çok katlı konut blokları",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 5,
+      "notable_architectural_features": [
+        "7 bloklu konut kümesi",
+        "Batı ucunda Şok Market ticari alt kat"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "gunduz_bakimevi",
+      "name": "Fırat Üniversitesi Gündüz Bakımevi",
+      "scene_building_ids": [
+        "osm_1353144284",
+        "osm_1396716495",
+        "osm_1396716496"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.681949,
+      "lon": 39.202191,
+      "mc_x": 1511,
+      "mc_y": 85,
+      "mc_z": -576,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Açık renkli alçak eğitim yapıları",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 2,
+      "notable_architectural_features": [
+        "İnsani ve Sosyal Bilimler kuzeyinde bahçeli 3 blok"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "universite_evi",
+      "name": "Üniversite Evi",
+      "scene_building_ids": [
+        "ms_286"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.679078,
+      "lon": 39.196558,
+      "mc_x": 777,
+      "mc_y": 78,
+      "mc_z": -97,
+      "official_area_m2": 5730,
+      "observed_facade_materials_and_colors": "Krem/gri modern cephe, geniş cam teraslar",
+      "observed_roof_style": "Düz / teras çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "Festival meydanı yanında sosyal merkez ve yemekhane"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_24"
+      ],
+      "video_frame_ids": [
+        "FU_VID_21"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/genel_2026_H0D7T8cytj4_sb_00.jpg",
+        "reference_data/video_storyboards/rektorluk_gezi_2_WyFMaDz54ng_sb_00.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "murad_camii",
+      "name": "Murad Camii ve Avlusu",
+      "scene_building_ids": [
+        "osm_397467731",
+        "osm_1353144274"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.679587,
+      "lon": 39.197796,
+      "mc_x": 938,
+      "mc_y": 80,
+      "mc_z": -182,
+      "official_area_m2": 2000,
+      "observed_facade_materials_and_colors": "Beyaz brüt beton dairesel avlu duvarları, geniş cam şeritler",
+      "observed_roof_style": "Mavi/gümüş merkezi kaburgalı kubbe",
+      "observed_floors": 1,
+      "notable_architectural_features": [
+        "Çift ince minare",
+        "Dairesel açık avlu ve gençlik merkezi",
+        "Park ve yürüyüş aksı bağlantısı"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_15",
+        "FU_PHOTO_23",
+        "FU_PHOTO_25"
+      ],
+      "video_frame_ids": [
+        "FU_VID_06",
+        "FU_VID_07",
+        "FU_VID_12",
+        "FU_VID_21"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/murad_camii_9uLzE3h5rOs_sb_01.jpg",
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_00.jpg",
+        "reference_data/video_storyboards/rektorluk_gezi_2_WyFMaDz54ng_sb_00.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "merkez_kutuphane",
+      "name": "Merkez Kütüphane",
+      "scene_building_ids": [
+        "osm_1353144286"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.679982,
+      "lon": 39.195935,
+      "mc_x": 695,
+      "mc_y": 82,
+      "mc_z": -247,
+      "official_area_m2": 14247,
+      "observed_facade_materials_and_colors": "Beyaz çerçeve, sıcak dikey ahşap güneş kırıcılar, koyu giydirme cam",
+      "observed_roof_style": "Düz modern parapet çatı",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "V-planlı modern kütle",
+        "Çatıda kırmızı 'KÜTÜPHANE' tabelası",
+        "İçeride kırmızı kavisli danışma bankosu ve otomasyon kioskları"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_04",
+        "FU_PHOTO_05",
+        "FU_PHOTO_06",
+        "FU_PHOTO_07",
+        "FU_PHOTO_08",
+        "FU_PHOTO_24",
+        "FU_PHOTO_25"
+      ],
+      "video_frame_ids": [
+        "FU_VID_03",
+        "FU_VID_04",
+        "FU_VID_05",
+        "FU_VID_13",
+        "FU_VID_14",
+        "FU_VID_15"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_00.jpg",
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_01.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "egitim_fakultesi",
+      "name": "Eğitim Fakültesi (A & B Blok)",
+      "scene_building_ids": [
+        "osm_574818160",
+        "osm_574818162"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.680737,
+      "lon": 39.194625,
+      "mc_x": 524,
+      "mc_y": 84,
+      "mc_z": -374,
+      "official_area_m2": 17724,
+      "observed_facade_materials_and_colors": "Zeytin/adaçayı yeşili cephe, beyaz/krem sütun ve çerçeveler, bordo giriş portali",
+      "observed_roof_style": "Kiremit kırma çatı",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "A Blok '1998' tabelalı giriş sundurması",
+        "Önünde kırmızı-yeşil basketbol sahası",
+        "B Blok kuzey aksı"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_39"
+      ],
+      "video_frame_ids": [
+        "FU_VID_03",
+        "FU_VID_04",
+        "FU_VID_22",
+        "FU_VID_25"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_00.jpg",
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_01.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "teknoloji_fakultesi",
+      "name": "Teknoloji Fakültesi",
+      "scene_building_ids": [
+        "osm_574818161",
+        "osm_1353144287"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.681215,
+      "lon": 39.195751,
+      "mc_x": 672,
+      "mc_y": 84,
+      "mc_z": -453,
+      "official_area_m2": 18275,
+      "observed_facade_materials_and_colors": "Krem/beyaz dış cephe, mavi/yeşil vurgular",
+      "observed_roof_style": "Kırma çatı (beyaz/kiremit tonları)",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "Eğitim Fakültesi doğusunda iki ana blok"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_39"
+      ],
+      "video_frame_ids": [
+        "FU_VID_04",
+        "FU_VID_22"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_01.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "saglik_hizmetleri_myo",
+      "name": "Sağlık Hizmetleri MYO",
+      "scene_building_ids": [
+        "osm_627563227"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.681718,
+      "lon": 39.193199,
+      "mc_x": 339,
+      "mc_y": 89,
+      "mc_z": -537,
+      "official_area_m2": 8139,
+      "observed_facade_materials_and_colors": "Krem sıva ve düzenli pencere modülleri",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "Hayvan Hastanesi doğusu"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "hayvan_hastanesi",
+      "name": "F.Ü. Hayvan Hastanesi ve Klinikler",
+      "scene_building_ids": [
+        "ms_196",
+        "ms_551",
+        "ms_188",
+        "ms_490",
+        "osm_627563229"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.6824,
+      "lon": 39.191838,
+      "mc_x": 161,
+      "mc_y": 93,
+      "mc_z": -651,
+      "official_area_m2": 6093,
+      "observed_facade_materials_and_colors": "Açık renk sıva, alçak klinik bloklar",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 2,
+      "notable_architectural_features": [
+        "Rektörlük Kampüsü batısında 5 blokluk klinik kompleksi"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "spor_salonu",
+      "name": "Çok Amaçlı Kapalı Spor Salonu & Olimpik Havuz",
+      "scene_building_ids": [
+        "osm_627563231"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.683172,
+      "lon": 39.193604,
+      "mc_x": 392,
+      "mc_y": 88,
+      "mc_z": -780,
+      "official_area_m2": 13500,
+      "observed_facade_materials_and_colors": "Gri metal cephe panelleri, krem alt baza, mavi giydirme cam fuaye",
+      "observed_roof_style": "Geniş kavisli tonoz çelik çatı",
+      "observed_floors": 2,
+      "notable_architectural_features": [
+        "'F.Ü. ÇOK AMAÇLI SPOR SALONU' giriş tabelası",
+        "İçeride betonarme kademeli tribünler ve çelik makas çatı (video tamamlanma aşaması)",
+        "Dışarıda geniş camlı fuaye"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_25"
+      ],
+      "video_frame_ids": [
+        "FU_VID_18",
+        "FU_VID_19",
+        "FU_VID_20",
+        "FU_VID_22"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_01.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "saglik_bilimleri_iibf",
+      "name": "Sağlık Bilimleri Fakültesi & İİBF",
+      "scene_building_ids": [
+        "ms_404",
+        "ms_600"
+      ],
+      "campus_zone": "Rektörlük Kampüsü",
+      "lat": 38.684269,
+      "lon": 39.19379,
+      "mc_x": 416,
+      "mc_y": 92,
+      "mc_z": -964,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem/açık gri fakülte cepheleri",
+      "observed_roof_style": "Kırma çatı",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "Spor Salonu kuzey aksında ardışık iki fakülte bloğu"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_12"
+      ],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "firat_hastanesi",
+      "name": "Fırat Üniversitesi Hastanesi Kompleksi",
+      "scene_building_ids": [
+        "ms_1508",
+        "ms_434",
+        "ms_538",
+        "ms_692",
+        "osm_1396716501"
+      ],
+      "campus_zone": "Sağlık / Hastane Kampüsü",
+      "lat": 38.681548,
+      "lon": 39.204674,
+      "mc_x": 1835,
+      "mc_y": 82,
+      "mc_z": -509,
+      "official_area_m2": 157646,
+      "observed_facade_materials_and_colors": "Krem ve adaçayı yeşili grid cephe, terakota şerit vurguları, geniş cam girişler",
+      "observed_roof_style": "Düz teknik çatı + helipad",
+      "observed_floors": 7,
+      "notable_architectural_features": [
+        "C2 Blok giriş sundurması",
+        "Otomatik cam poliklinik kapıları",
+        "Çatı helipad ve morg/klinik ek blokları",
+        "MS #281 açık otopark artefakt olarak ayrıştırıldı"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_27"
+      ],
+      "video_frame_ids": [
+        "FU_VID_30",
+        "FU_VID_31",
+        "FU_VID_32"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/genel_2026_H0D7T8cytj4_sb_00.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "dis_tip_kompleksi",
+      "name": "Diş Hekimliği & Tıp Fakültesi Kompleksi",
+      "scene_building_ids": [
+        "ms_103",
+        "ms_334",
+        "osm_1396716478",
+        "osm_1396716479"
+      ],
+      "campus_zone": "Sağlık / Hastane Kampüsü",
+      "lat": 38.679426,
+      "lon": 39.205697,
+      "mc_x": 1968,
+      "mc_y": 76,
+      "mc_z": -155,
+      "official_area_m2": 21433,
+      "observed_facade_materials_and_colors": "Beyaz/krem cephe, cam şeritler, modern sağlık tabelaları",
+      "observed_roof_style": "Kırmızı kırma çatı (#34) ve düz çatı (#80/#119/#35)",
+      "observed_floors": 5,
+      "notable_architectural_features": [
+        "#80 kuzeyi Diş Hekimliği, güneyi Tıp Fak.",
+        "#34 Tıp Fak. Dekanlık kırmızı çatılı beyaz kanat",
+        "#35 Ağız ve Diş Sağlığı Hst."
+      ],
+      "photo_ids": [
+        "FU_PHOTO_13",
+        "FU_PHOTO_14"
+      ],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "mimarlik_yazilim",
+      "name": "Mimarlık Fakültesi, Enformatik & Yazılım Müh.",
+      "scene_building_ids": [
+        "osm_1133586389"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.674647,
+      "lon": 39.192613,
+      "mc_x": 262,
+      "mc_y": 75,
+      "mc_z": 643,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Beyaz yatay nervürlü prekast U-plan cephe, kırmızı kaplamalı mavi cam kule",
+      "observed_roof_style": "Düz modern çatı",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "U-avlu peyzajı",
+        "Gün ışığı alan açık merdivenli atrium",
+        "Kuzey kanatta Enformatik ve Yazılım Mühendisliği"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_09"
+      ],
+      "video_frame_ids": [],
+      "storyboard_files": [
+        "reference_data/video_storyboards/mimarlik_fak_9v0CRSB6mp0_sb_00.jpg",
+        "reference_data/video_storyboards/havadan_2026_0BZG32H7PUU_sb_01.jpg",
+        "reference_data/video_storyboards/genel_2026_H0D7T8cytj4_sb_00.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "akm",
+      "name": "Atatürk Kültür Merkezi (AKM)",
+      "scene_building_ids": [
+        "ms_1261"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.673734,
+      "lon": 39.189234,
+      "mc_x": -178,
+      "mc_y": 78,
+      "mc_z": 796,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Açık taş/krem dış cephe, kavisli plan geometrisi",
+      "observed_roof_style": "Metal kaplama kavisli çatı",
+      "observed_floors": 2,
+      "notable_architectural_features": [
+        "Yenilenen antrasit koltuklu salon",
+        "Koyu mavi perdeli ana sahne",
+        "Arşivde kırmızı koltuklu ahşap duvarlı görünüm"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_41"
+      ],
+      "video_frame_ids": [
+        "FU_VID_16",
+        "FU_VID_17"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/akm_yenilendi_Op5yO71ePzI_sb_00.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "arkeoloji_muzesi",
+      "name": "Elazığ Arkeoloji ve Etnografya Müzesi & Kafe",
+      "scene_building_ids": [
+        "ms_734",
+        "ms_746"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.673129,
+      "lon": 39.190409,
+      "mc_x": -24,
+      "mc_y": 74,
+      "mc_z": 896,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Sıcak taş/krem müze cephesi ve geniş camlı sergi salonları",
+      "observed_roof_style": "Kiremit kırma çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "İçeride arkeolojik/etnografik sergi vitrinleri",
+        "Kuzeydoğuda Müze'nin Kahvesi (#211)"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_21"
+      ],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "muhendislik_merkez",
+      "name": "Mühendislik Fakültesi Merkez & Bölüm Blokları",
+      "scene_building_ids": [
+        "ms_1523",
+        "ms_1211",
+        "ms_755",
+        "ms_1475",
+        "ms_108",
+        "ms_1252"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.674266,
+      "lon": 39.187194,
+      "mc_x": -444,
+      "mc_y": 82,
+      "mc_z": 707,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem/bej klasik sıva, düzenli pencere sıraları",
+      "observed_roof_style": "Kiremit kırma çatı gridi",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "Çam ağaçlı kampüs bulvarları",
+        "Klasik 3 katlı mühendislik aksı"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [
+        "FU_VID_02",
+        "FU_VID_29"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/muhendislik_drone_G1MgGoOaToI_sb_01.jpg",
+        "reference_data/video_storyboards/muhendislik_drone_G1MgGoOaToI_sb_02.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "elektrik_elektronik",
+      "name": "Elektrik-Elektronik Mühendisliği",
+      "scene_building_ids": [
+        "ms_341",
+        "ms_585",
+        "ms_690"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.674877,
+      "lon": 39.186317,
+      "mc_x": -558,
+      "mc_y": 84,
+      "mc_z": 605,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem/gri betonarme cephe",
+      "observed_roof_style": "Kiremit kırma çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "3 bitişik/yakın bölüm bloğu (#120/#176/#196)"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [
+        "FU_VID_02"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/muhendislik_drone_G1MgGoOaToI_sb_02.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "insaat_muhendisligi",
+      "name": "İnşaat Mühendisliği Bölümü",
+      "scene_building_ids": [
+        "ms_160",
+        "ms_242"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.673179,
+      "lon": 39.187618,
+      "mc_x": -388,
+      "mc_y": 78,
+      "mc_z": 888,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Krem ve açık kahve cephe, kırmızı bölüm tabelası",
+      "observed_roof_style": "Kiremit kırma çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "'İNŞAAT MÜHENDİSLİĞİ BÖLÜMÜ' yazılı giriş"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_44"
+      ],
+      "video_frame_ids": [
+        "FU_VID_29"
+      ],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "jeoloji_muhendisligi",
+      "name": "Jeoloji Mühendisliği Bölümü",
+      "scene_building_ids": [
+        "ms_1320"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.673159,
+      "lon": 39.186045,
+      "mc_x": -594,
+      "mc_y": 81,
+      "mc_z": 892,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Klasik krem/bej mühendislik cephesi",
+      "observed_roof_style": "Kiremit kırma çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "İnşaat Müh. batısında (#307)"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [
+        "FU_VID_29"
+      ],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "bilgisayar_muhendisligi",
+      "name": "Bilgisayar Mühendisliği Bölümü ve Ek Blok",
+      "scene_building_ids": [
+        "ms_932",
+        "ms_1260"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.672539,
+      "lon": 39.18852,
+      "mc_x": -272,
+      "mc_y": 76,
+      "mc_z": 996,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Açık gri/krem cephe, modern cam girişler",
+      "observed_roof_style": "Düz / düşük eğimli çatı",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "Ana blok (#249) ve güney laboratuvar ek bloğu (#290)"
+      ],
+      "photo_ids": [],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    },
+    {
+      "landmark_group_id": "misafirhane_yurtlar",
+      "name": "Misafirhane ve KYK Öğrenci Yurtları",
+      "scene_building_ids": [
+        "ms_1226",
+        "osm_574057185",
+        "osm_574057186",
+        "osm_574057187",
+        "ms_412",
+        "ms_719",
+        "ms_760",
+        "ms_220",
+        "ms_1492",
+        "ms_584",
+        "ms_471",
+        "ms_121"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.675688,
+      "lon": 39.18447,
+      "mc_x": -799,
+      "mc_y": 89,
+      "mc_z": 470,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Harput KYK: krem/beyaz 3 paralel 5K blok + mavi cam şeritler; Sare Ana KYK: bordo/beyaz cephe",
+      "observed_roof_style": "Düz teras (Harput KYK) ve kırma çatı (Sare Ana/YK)",
+      "observed_floors": 5,
+      "notable_architectural_features": [
+        "Harput KYK önünde kademeli sosyal salon ve spor sahası",
+        "Misafirhane (#284) yanında mavi yüzme havuzu"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_42",
+        "FU_PHOTO_43"
+      ],
+      "video_frame_ids": [
+        "FU_VID_01"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/muhendislik_drone_G1MgGoOaToI_sb_01.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "ilahiyat_eczacilik_anaokulu",
+      "name": "İlahiyat Fakültesi, Eczacılık Fak. ve Fırat Anaokulu",
+      "scene_building_ids": [
+        "ms_34",
+        "ms_1506",
+        "ms_464",
+        "ms_530",
+        "ms_910",
+        "ms_954",
+        "ms_641",
+        "ms_12",
+        "ms_661",
+        "ms_123"
+      ],
+      "campus_zone": "Mühendislik Kampüsü",
+      "lat": 38.678298,
+      "lon": 39.188715,
+      "mc_x": -246,
+      "mc_y": 90,
+      "mc_z": 34,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Eczacılık: zeytin/adaçayı yeşili cephe, krem pilastrlar ve kırmızı tabela; İlahiyat: klasik krem/kiremit; Anaokulu: dairesel renkli kampüs",
+      "observed_roof_style": "Düz modern (Eczacılık) ve kırma çatı (İlahiyat)",
+      "observed_floors": 4,
+      "notable_architectural_features": [
+        "İlahiyat Camii (#147) ve TÖMER",
+        "Dairesel planlı Fırat Anaokulu (#189/#60/#190/#86)"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_45"
+      ],
+      "video_frame_ids": [
+        "FU_VID_24"
+      ],
+      "storyboard_files": [
+        "reference_data/video_storyboards/muhendislik_drone_G1MgGoOaToI_sb_01.jpg"
+      ]
+    },
+    {
+      "landmark_group_id": "firat_teknokent_bati",
+      "name": "Fırat Teknokent & İpek Yolu Gençlik Merkezi",
+      "scene_building_ids": [
+        "ms_297",
+        "osm_775607805",
+        "osm_1396845103"
+      ],
+      "campus_zone": "Batı Kampüs / Teknokent",
+      "lat": 38.681699,
+      "lon": 39.1775,
+      "mc_x": -1708,
+      "mc_y": 123,
+      "mc_z": -534,
+      "official_area_m2": null,
+      "observed_facade_materials_and_colors": "Modern cam giydirme, beyaz/antrasit alüminyum paneller",
+      "observed_roof_style": "Düz modern çatı",
+      "observed_floors": 3,
+      "notable_architectural_features": [
+        "Batı Kampüs GES sahası yanında Ar-Ge kampüsü",
+        "V-planlı İpek Yolu Gençlik Merkezi"
+      ],
+      "photo_ids": [
+        "FU_PHOTO_11"
+      ],
+      "video_frame_ids": [],
+      "storyboard_files": []
+    }
+  ]
+}

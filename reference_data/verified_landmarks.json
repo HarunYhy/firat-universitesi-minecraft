@@ -1,6 +1,8 @@
 {
   "generated_at": "2026-12-30",
-  "description": "Google Hybrid z=17, ESRI z=16/z=18, OpenStreetMap, OpenTopoMap, CartoDB, Yapı İşleri resmi listesi ve 27 doğrulanmış çok-kaynaklı fotoğrafla güncellenmiş Fırat Üniversitesi yer işaretleri",
+  "version": "v3",
+  "description": "Google Hybrid z=18 (4 kadran), Bing Aerial z=17, Yandex Satellite z=17, ESRI z=16/z=18, OSM (850 özellik), Yapı İşleri resmi listesi ve 81 doğrulanmış çok-kaynaklı fotoğraf/video karesiyle güncellenmiş Fırat Üniversitesi yer işaretleri (v3 ID doğrulaması tamamlandı).",
+  "total_overrides": 108,
   "overrides": {
     "ms_494": {
       "building_id": "ms_494",
@@ -17,13 +19,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.67779,
-      "lon": 39.201795,
-      "mc_x": 1459,
+      "lat": 38.677797,
+      "lon": 39.201704,
+      "mc_x": 1447,
       "mc_y": 75,
-      "mc_z": 119,
+      "mc_z": 117,
       "official_area_m2": 4092,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18 + Yapı İşleri (4.092 m²)"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18 + Yapı İşleri (4.092 m²)",
+      "scene_index": 153
     },
     "ms_1437": {
       "building_id": "ms_1437",
@@ -46,104 +49,115 @@
       "mc_y": 75,
       "mc_z": 132,
       "official_area_m2": 5800,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (5.800 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (5.800 m²)",
+      "scene_index": 327
     },
     "ms_155": {
       "building_id": "ms_155",
-      "name": "İnsani ve Sosyal Bilimler Fakültesi & Sosyal Bilimler Enst.",
-      "hero_label": "Insani & Sosyal Bilimler",
+      "scene_index": 89,
+      "name": "Fen-Edebiyat & İnsani ve Sosyal Bilimler Fakültesi (Kuzey Blok)",
+      "hero_label": "Insani & Fen-Edebiyat",
       "archetype": "hero_faculty",
       "floors": 4,
       "floor_h": 5,
       "campus_zone": "Rektörlük Kampüsü",
       "tags": [
+        "fen_edebiyat_fakultesi",
         "insani_sosyal_bilimler",
-        "sosyal_bilimler_enstitusu",
         "fakulte",
         "rektorluk_kampusu",
-        "kaynak:google_hybrid",
-        "kaynak:youtube_drone"
+        "kaynak:google_hybrid_z18",
+        "kaynak:youtube_drone",
+        "kaynak:flickr"
       ],
-      "lat": 38.681439,
-      "lon": 39.202966,
-      "mc_x": 1612,
+      "lat": 38.681447,
+      "lon": 39.202956,
+      "mc_x": 1611,
       "mc_y": 84,
-      "mc_z": -491,
+      "mc_z": -492,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + Drone Foto (FU_PHOTO_26)"
+      "verification_source": "Google Hybrid z=18 (#89) + FU_PHOTO_26/32 + 4 YT Drone (FU_VID_08..11)"
     },
     "ms_439": {
       "building_id": "ms_439",
-      "name": "İnsani ve Sosyal Bilimler Fakültesi & Sosyal Bilimler Enst.",
+      "scene_index": 142,
+      "name": "Fen-Edebiyat & İnsani ve Sosyal Bilimler Fakültesi (Güney Blok)",
       "hero_label": "",
       "archetype": "hero_faculty",
       "floors": 4,
       "floor_h": 5,
       "campus_zone": "Rektörlük Kampüsü",
       "tags": [
+        "fen_edebiyat_fakultesi",
         "insani_sosyal_bilimler",
-        "sosyal_bilimler_enstitusu",
         "fakulte",
         "rektorluk_kampusu",
-        "kaynak:google_hybrid",
-        "kaynak:youtube_drone"
+        "kaynak:google_hybrid_z18",
+        "kaynak:youtube_drone",
+        "kaynak:flickr"
       ],
-      "lat": 38.68095,
-      "lon": 39.202653,
-      "mc_x": 1571,
+      "lat": 38.681024,
+      "lon": 39.202474,
+      "mc_x": 1548,
       "mc_y": 83,
-      "mc_z": -409,
+      "mc_z": -422,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + Drone Foto (FU_PHOTO_26)"
+      "verification_source": "Google Hybrid z=18 (#142) + FU_PHOTO_32 + YT Drone (FU_VID_08..11)"
     },
     "osm_1396716480": {
       "building_id": "osm_1396716480",
-      "name": "Adli Bilişim Mühendisliği / Fen Fak.",
-      "hero_label": "Adli Bilisim / Fen Fak.",
+      "scene_index": 36,
+      "name": "Fırat Üniversitesi Sosyal Bilimler Enstitüsü",
+      "hero_label": "Sosyal Bilimler Enst.",
       "archetype": "hero_faculty",
-      "floors": 4,
+      "floors": 3,
       "floor_h": 5,
       "campus_zone": "Rektörlük Kampüsü",
       "tags": [
-        "adli_bilisim",
-        "fen_fakultesi",
-        "fakulte",
+        "sosyal_bilimler_enstitusu",
+        "enstitu",
         "rektorluk_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.680633,
-      "lon": 39.20044,
+      "lat": 38.680657,
+      "lon": 39.200439,
       "mc_x": 1283,
       "mc_y": 82,
-      "mc_z": -356,
+      "mc_z": -360,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18"
+      "verification_source": "Google Hybrid z=18 ID overlay (#36): Sosyal Bilimler Enstitüsü (v2 Adli Bilişim hatası düzeltildi)"
     },
     "osm_1396716482": {
       "building_id": "osm_1396716482",
-      "name": "Sosyal Tesisler / Fen Fakültesi",
-      "hero_label": "Fen Fak. & Sosyal Tesis",
+      "scene_index": 38,
+      "name": "FÜBAP & Adli Bilişim Mühendisliği (Dumanlı's Lab)",
+      "hero_label": "FUBAP & Adli Bilisim",
       "archetype": "hero_faculty",
-      "floors": 4,
+      "floors": 3,
       "floor_h": 5,
       "campus_zone": "Rektörlük Kampüsü",
       "tags": [
-        "sosyal_tesis",
-        "fen_fakultesi",
+        "fubap",
+        "adli_bilisim",
+        "laboratuvar",
+        "dumanlis_lab",
         "rektorluk_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.679971,
-      "lon": 39.200446,
-      "mc_x": 1284,
+      "lat": 38.679978,
+      "lon": 39.200435,
+      "mc_x": 1282,
       "mc_y": 80,
-      "mc_z": -246,
+      "mc_z": -247,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18"
+      "verification_source": "Google Hybrid z=18 ID overlay (#38): FÜBAP / Dumanlı's Lab / batı ucu Adli Bilişim Müh. (v2 Sosyal Tesis hatası düzeltildi)"
     },
     "ms_537": {
       "building_id": "ms_537",
-      "name": "Veteriner Fakültesi",
+      "scene_index": 165,
+      "name": "Fırat Üniversitesi Veteriner Fakültesi",
       "hero_label": "Veteriner Fak.",
       "archetype": "hero_faculty",
       "floors": 4,
@@ -151,39 +165,43 @@
       "campus_zone": "Rektörlük Kampüsü",
       "tags": [
         "veteriner_fakultesi",
+        "hayvan_anatomi_muzesi",
         "fakulte",
         "rektorluk_kampusu",
-        "kaynak:google_hybrid"
+        "kaynak:google_hybrid_z18",
+        "kaynak:dailymotion"
       ],
-      "lat": 38.679218,
-      "lon": 39.200493,
-      "mc_x": 1290,
+      "lat": 38.679262,
+      "lon": 39.200548,
+      "mc_x": 1297,
       "mc_y": 78,
-      "mc_z": -120,
+      "mc_z": -127,
       "official_area_m2": 23623,
-      "verification_source": "Google Hybrid z=17 + Foto (FU_PHOTO_10) + Yapı İşleri (23.623 m²)"
+      "verification_source": "Google Hybrid z=18 (#165) + FU_PHOTO_10 + DM Hayvan Anatomi Müzesi (FU_VID_33) + Yapı İşleri (23.623 m²)"
     },
     "ms_1198": {
       "building_id": "ms_1198",
-      "name": "Veteriner Fakültesi",
-      "hero_label": "",
+      "scene_index": 278,
+      "name": "Fırat Üniversitesi Enformatik Birimi",
+      "hero_label": "Enformatik Birimi",
       "archetype": "hero_faculty",
-      "floors": 4,
+      "floors": 3,
       "floor_h": 5,
       "campus_zone": "Rektörlük Kampüsü",
       "tags": [
-        "veteriner_fakultesi",
-        "fakulte",
+        "enformatik",
+        "birim",
         "rektorluk_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.679516,
-      "lon": 39.200451,
-      "mc_x": 1284,
+      "lat": 38.679587,
+      "lon": 39.200435,
+      "mc_x": 1282,
       "mc_y": 79,
-      "mc_z": -170,
-      "official_area_m2": 23623,
-      "verification_source": "Google Hybrid z=17 + Foto (FU_PHOTO_10) + Yapı İşleri (23.623 m²)"
+      "mc_z": -182,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#278): Enformatik Birimi (v2 Veteriner hatası düzeltildi)"
     },
     "osm_1353144277": {
       "building_id": "osm_1353144277",
@@ -199,13 +217,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.682222,
-      "lon": 39.198633,
-      "mc_x": 1047,
+      "lat": 38.682211,
+      "lon": 39.198649,
+      "mc_x": 1049,
       "mc_y": 89,
-      "mc_z": -621,
+      "mc_z": -620,
       "official_area_m2": 21970,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)",
+      "scene_index": 22
     },
     "osm_1353144278": {
       "building_id": "osm_1353144278",
@@ -221,13 +240,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.682206,
-      "lon": 39.197299,
-      "mc_x": 873,
+      "lat": 38.682195,
+      "lon": 39.197314,
+      "mc_x": 875,
       "mc_y": 87,
-      "mc_z": -619,
+      "mc_z": -617,
       "official_area_m2": 21970,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)",
+      "scene_index": 23
     },
     "osm_1353144279": {
       "building_id": "osm_1353144279",
@@ -243,13 +263,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.682421,
-      "lon": 39.197985,
-      "mc_x": 963,
+      "lat": 38.682411,
+      "lon": 39.198001,
+      "mc_x": 965,
       "mc_y": 89,
-      "mc_z": -655,
+      "mc_z": -653,
       "official_area_m2": 21970,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)",
+      "scene_index": 24
     },
     "osm_1353144280": {
       "building_id": "osm_1353144280",
@@ -265,13 +286,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681615,
-      "lon": 39.198095,
-      "mc_x": 977,
+      "lat": 38.681605,
+      "lon": 39.198127,
+      "mc_x": 981,
       "mc_y": 86,
-      "mc_z": -520,
+      "mc_z": -518,
       "official_area_m2": 21970,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)",
+      "scene_index": 25
     },
     "osm_1353144281": {
       "building_id": "osm_1353144281",
@@ -287,13 +309,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681646,
-      "lon": 39.198688,
-      "mc_x": 1054,
+      "lat": 38.681638,
+      "lon": 39.198692,
+      "mc_x": 1055,
       "mc_y": 86,
-      "mc_z": -525,
+      "mc_z": -524,
       "official_area_m2": 21970,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)",
+      "scene_index": 26
     },
     "osm_1353144282": {
       "building_id": "osm_1353144282",
@@ -309,35 +332,39 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681841,
-      "lon": 39.199253,
-      "mc_x": 1128,
+      "lat": 38.681831,
+      "lon": 39.199268,
+      "mc_x": 1130,
       "mc_y": 87,
-      "mc_z": -558,
+      "mc_z": -556,
       "official_area_m2": 21970,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)",
+      "scene_index": 27
     },
     "osm_1353144283": {
       "building_id": "osm_1353144283",
-      "name": "Rektörlük Lojmanları",
+      "scene_index": 28,
+      "name": "Rektörlük Lojmanları Batı / Ticari Blok (Şok Market)",
       "hero_label": "",
       "archetype": "residential_lojman",
-      "floors": 5,
+      "floors": 4,
       "floor_h": 5,
       "campus_zone": "Rektörlük Kampüsü",
       "tags": [
         "lojman",
-        "konut",
+        "ticari",
+        "sok_market",
         "rektorluk_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.682002,
-      "lon": 39.200468,
-      "mc_x": 1286,
+      "lat": 38.681995,
+      "lon": 39.200408,
+      "mc_x": 1279,
       "mc_y": 87,
-      "mc_z": -585,
-      "official_area_m2": 21970,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (21.970 m²)"
+      "mc_z": -584,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#28): Şok Market etiketli batı apartman/ticari blok"
     },
     "ms_286": {
       "building_id": "ms_286",
@@ -359,9 +386,10 @@
       "lon": 39.196558,
       "mc_x": 777,
       "mc_y": 78,
-      "mc_z": -96,
+      "mc_z": -97,
       "official_area_m2": 5730,
-      "verification_source": "Google Hybrid z=17 + Drone Foto (FU_PHOTO_24) + Yapı İşleri (5.730 m²)"
+      "verification_source": "Google Hybrid z=17 + Drone Foto (FU_PHOTO_24) + Yapı İşleri (5.730 m²)",
+      "scene_index": 110
     },
     "osm_397467731": {
       "building_id": "osm_397467731",
@@ -380,13 +408,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.679397,
-      "lon": 39.197782,
-      "mc_x": 936,
+      "lat": 38.679424,
+      "lon": 39.197805,
+      "mc_x": 939,
       "mc_y": 79,
-      "mc_z": -150,
+      "mc_z": -154,
       "official_area_m2": 2000,
-      "verification_source": "Google Hybrid z=17 + OSM 397467731 + 2 Foto"
+      "verification_source": "Google Hybrid z=17 + OSM 397467731 + 2 Foto",
+      "scene_index": 0
     },
     "osm_1353144274": {
       "building_id": "osm_1353144274",
@@ -402,13 +431,14 @@
         "avlu",
         "rektorluk_kampusu"
       ],
-      "lat": 38.679749,
-      "lon": 39.197785,
+      "lat": 38.67975,
+      "lon": 39.197787,
       "mc_x": 937,
       "mc_y": 80,
-      "mc_z": -208,
+      "mc_z": -209,
       "official_area_m2": null,
-      "verification_source": "ESRI z=18 + OSM 1353144274"
+      "verification_source": "ESRI z=18 + OSM 1353144274",
+      "scene_index": 58
     },
     "osm_1353144286": {
       "building_id": "osm_1353144286",
@@ -426,13 +456,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.68001,
-      "lon": 39.195966,
-      "mc_x": 700,
+      "lat": 38.679982,
+      "lon": 39.195935,
+      "mc_x": 695,
       "mc_y": 82,
-      "mc_z": -252,
+      "mc_z": -247,
       "official_area_m2": 14247,
-      "verification_source": "Google Hybrid z=17 + OSM 1353144286 + 5 Foto + Yapı İşleri (14.247 m²)"
+      "verification_source": "Google Hybrid z=17 + OSM 1353144286 + 5 Foto + Yapı İşleri (14.247 m²)",
+      "scene_index": 31
     },
     "osm_574818160": {
       "building_id": "osm_574818160",
@@ -448,13 +479,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.680185,
-      "lon": 39.194894,
-      "mc_x": 560,
+      "lat": 38.680217,
+      "lon": 39.194744,
+      "mc_x": 540,
       "mc_y": 83,
-      "mc_z": -281,
+      "mc_z": -287,
       "official_area_m2": 9626,
-      "verification_source": "Google Hybrid z=17 + OSM 574818160 + Yapı İşleri (9.626 m²)"
+      "verification_source": "Google Hybrid z=17 + OSM 574818160 + Yapı İşleri (9.626 m²)",
+      "scene_index": 4
     },
     "osm_574818162": {
       "building_id": "osm_574818162",
@@ -476,7 +508,8 @@
       "mc_y": 85,
       "mc_z": -461,
       "official_area_m2": 8098,
-      "verification_source": "Google Hybrid z=17 + OSM 574818162 + Yapı İşleri (8.098 m²)"
+      "verification_source": "Google Hybrid z=17 + OSM 574818162 + Yapı İşleri (8.098 m²)",
+      "scene_index": 6
     },
     "osm_574818161": {
       "building_id": "osm_574818161",
@@ -492,13 +525,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.680922,
-      "lon": 39.195725,
-      "mc_x": 668,
+      "lat": 38.68094,
+      "lon": 39.195779,
+      "mc_x": 675,
       "mc_y": 84,
-      "mc_z": -404,
+      "mc_z": -407,
       "official_area_m2": 18275,
-      "verification_source": "Google Hybrid z=17 + OSM 574818161 + Yapı İşleri (18.275 m²)"
+      "verification_source": "Google Hybrid z=17 + OSM 574818161 + Yapı İşleri (18.275 m²)",
+      "scene_index": 5
     },
     "osm_1353144287": {
       "building_id": "osm_1353144287",
@@ -514,13 +548,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681454,
-      "lon": 39.195648,
-      "mc_x": 658,
+      "lat": 38.68149,
+      "lon": 39.195723,
+      "mc_x": 668,
       "mc_y": 85,
-      "mc_z": -493,
+      "mc_z": -499,
       "official_area_m2": 18275,
-      "verification_source": "Google Hybrid z=17 + OSM 574818161 + Yapı İşleri (18.275 m²)"
+      "verification_source": "Google Hybrid z=17 + OSM 574818161 + Yapı İşleri (18.275 m²)",
+      "scene_index": 32
     },
     "osm_627563227": {
       "building_id": "osm_627563227",
@@ -536,13 +571,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681724,
-      "lon": 39.193098,
-      "mc_x": 326,
+      "lat": 38.681718,
+      "lon": 39.193199,
+      "mc_x": 339,
       "mc_y": 89,
-      "mc_z": -538,
+      "mc_z": -537,
       "official_area_m2": 8139,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (8.139 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (8.139 m²)",
+      "scene_index": 7
     },
     "ms_196": {
       "building_id": "ms_196",
@@ -564,7 +600,8 @@
       "mc_y": 93,
       "mc_z": -631,
       "official_area_m2": 6093,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)",
+      "scene_index": 95
     },
     "ms_551": {
       "building_id": "ms_551",
@@ -580,13 +617,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.682595,
-      "lon": 39.190873,
-      "mc_x": 36,
+      "lat": 38.682594,
+      "lon": 39.190855,
+      "mc_x": 33,
       "mc_y": 94,
       "mc_z": -684,
       "official_area_m2": 6093,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)",
+      "scene_index": 168
     },
     "ms_188": {
       "building_id": "ms_188",
@@ -608,7 +646,8 @@
       "mc_y": 94,
       "mc_z": -678,
       "official_area_m2": 6093,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)",
+      "scene_index": 94
     },
     "ms_490": {
       "building_id": "ms_490",
@@ -630,7 +669,8 @@
       "mc_y": 94,
       "mc_z": -701,
       "official_area_m2": 6093,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)",
+      "scene_index": 152
     },
     "osm_627563229": {
       "building_id": "osm_627563229",
@@ -646,13 +686,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681808,
-      "lon": 39.194129,
-      "mc_x": 460,
+      "lat": 38.681867,
+      "lon": 39.194134,
+      "mc_x": 461,
       "mc_y": 89,
-      "mc_z": -552,
+      "mc_z": -562,
       "official_area_m2": 6093,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)"
+      "verification_source": "Google Hybrid z=17 + Yapı İşleri (6.093 m²)",
+      "scene_index": 8
     },
     "osm_627563231": {
       "building_id": "osm_627563231",
@@ -669,13 +710,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.683023,
-      "lon": 39.19358,
-      "mc_x": 388,
+      "lat": 38.683172,
+      "lon": 39.193604,
+      "mc_x": 392,
       "mc_y": 88,
-      "mc_z": -755,
+      "mc_z": -780,
       "official_area_m2": 13500,
-      "verification_source": "Google Hybrid z=17 + OSM 627563231 + Yapı İşleri (13.500 m²)"
+      "verification_source": "Google Hybrid z=17 + OSM 627563231 + Yapı İşleri (13.500 m²)",
+      "scene_index": 9
     },
     "ms_404": {
       "building_id": "ms_404",
@@ -691,13 +733,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.684059,
-      "lon": 39.193792,
-      "mc_x": 416,
+      "lat": 38.683906,
+      "lon": 39.193764,
+      "mc_x": 412,
       "mc_y": 92,
-      "mc_z": -928,
+      "mc_z": -903,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Spor Salonu kuzeyi)"
+      "verification_source": "Google Hybrid z=17 (Spor Salonu kuzeyi)",
+      "scene_index": 133
     },
     "ms_600": {
       "building_id": "ms_600",
@@ -714,13 +757,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.68465,
-      "lon": 39.193798,
-      "mc_x": 417,
+      "lat": 38.684632,
+      "lon": 39.193816,
+      "mc_x": 419,
       "mc_y": 92,
-      "mc_z": -1027,
+      "mc_z": -1024,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Sağlık Bilimleri kuzeyi)"
+      "verification_source": "Google Hybrid z=17 (Sağlık Bilimleri kuzeyi)",
+      "scene_index": 181
     },
     "ms_1478": {
       "building_id": "ms_1478",
@@ -736,13 +780,14 @@
         "rektorluk_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.68507,
-      "lon": 39.196795,
-      "mc_x": 808,
+      "lat": 38.685046,
+      "lon": 39.196786,
+      "mc_x": 806,
       "mc_y": 101,
-      "mc_z": -1097,
+      "mc_z": -1093,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=17",
+      "scene_index": 334
     },
     "ms_1508": {
       "building_id": "ms_1508",
@@ -760,13 +805,14 @@
         "saglik_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681857,
-      "lon": 39.205239,
+      "lat": 38.68175,
+      "lon": 39.205236,
       "mc_x": 1908,
       "mc_y": 82,
-      "mc_z": -561,
+      "mc_z": -543,
       "official_area_m2": 157646,
-      "verification_source": "Google Hybrid z=17 + OSM W438276345 + Yapı İşleri (157.646 m²)"
+      "verification_source": "Google Hybrid z=17 + OSM W438276345 + Yapı İşleri (157.646 m²)",
+      "scene_index": 345
     },
     "ms_434": {
       "building_id": "ms_434",
@@ -782,13 +828,14 @@
         "saglik_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.682069,
-      "lon": 39.204645,
-      "mc_x": 1831,
+      "lat": 38.682013,
+      "lon": 39.204573,
+      "mc_x": 1821,
       "mc_y": 83,
-      "mc_z": -596,
+      "mc_z": -587,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + OSM W438276345"
+      "verification_source": "Google Hybrid z=17 + OSM W438276345",
+      "scene_index": 141
     },
     "ms_538": {
       "building_id": "ms_538",
@@ -804,13 +851,14 @@
         "saglik_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.680929,
-      "lon": 39.204816,
-      "mc_x": 1853,
+      "lat": 38.680935,
+      "lon": 39.204788,
+      "mc_x": 1850,
       "mc_y": 80,
-      "mc_z": -406,
+      "mc_z": -407,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + OSM W438276345"
+      "verification_source": "Google Hybrid z=17 + OSM W438276345",
+      "scene_index": 166
     },
     "ms_692": {
       "building_id": "ms_692",
@@ -826,183 +874,204 @@
         "saglik_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.680766,
-      "lon": 39.20572,
-      "mc_x": 1971,
+      "lat": 38.680785,
+      "lon": 39.205538,
+      "mc_x": 1947,
       "mc_y": 80,
-      "mc_z": -378,
+      "mc_z": -382,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + OSM W438276345"
+      "verification_source": "Google Hybrid z=17 + OSM W438276345",
+      "scene_index": 197
     },
     "ms_1205": {
       "building_id": "ms_1205",
-      "name": "F.Ü. Hastanesi Çok Katlı Otopark",
-      "hero_label": "Hastane Otoparki",
-      "archetype": "workshop_lab",
-      "floors": 4,
-      "floor_h": 4,
+      "scene_index": 281,
+      "name": "F.Ü. Hastanesi Kuzey Açık Otopark Alanı (MS Footprint Artefaktı)",
+      "hero_label": "",
+      "archetype": "utility_small",
+      "floors": 1,
+      "floor_h": 2,
       "campus_zone": "Sağlık / Hastane Kampüsü",
       "tags": [
-        "otopark",
-        "hastane_bolgesi",
+        "acik_otopark",
+        "footprint_artefakti",
+        "duzeltildi",
         "saglik_kampusu",
-        "kaynak:google_hybrid"
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.682729,
       "lon": 39.204408,
       "mc_x": 1800,
       "mc_y": 86,
       "mc_z": -706,
-      "official_area_m2": 16080,
-      "verification_source": "Google Hybrid z=17 + Yapı İşleri (16.080 m²)"
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#281): MS Buildings poligonu park halindeki araçları bina olarak algılamış; açık otopark olarak düzeltildi"
     },
     "ms_103": {
       "building_id": "ms_103",
-      "name": "Tıp Fakültesi",
-      "hero_label": "Tip Fakultesi",
+      "scene_index": 80,
+      "name": "Diş Hekimliği Fakültesi & Tıp Fakültesi Kompleksi",
+      "hero_label": "Dis Hekimligi & Tip",
       "archetype": "hero_faculty",
       "floors": 5,
       "floor_h": 5,
       "campus_zone": "Sağlık / Hastane Kampüsü",
       "tags": [
+        "dis_hekimligi_fakultesi",
         "tip_fakultesi",
         "fakulte",
         "saglik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.679436,
-      "lon": 39.205037,
-      "mc_x": 1882,
+      "lat": 38.67949,
+      "lon": 39.204953,
+      "mc_x": 1871,
       "mc_y": 77,
-      "mc_z": -156,
-      "official_area_m2": 21433,
-      "verification_source": "Google Hybrid z=17 + Foto + Yapı İşleri (21.433 m²)"
+      "mc_z": -165,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#80): Kuzey kanadı Diş Hekimliği Fak., güney kanadı Tıp Fak. (v2 swap düzeltildi)"
     },
     "osm_1396716478": {
       "building_id": "osm_1396716478",
-      "name": "Tıp Fakültesi",
-      "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 5,
-      "floor_h": 5,
-      "campus_zone": "Sağlık / Hastane Kampüsü",
-      "tags": [
-        "tip_fakultesi",
-        "fakulte",
-        "saglik_kampusu",
-        "kaynak:google_hybrid"
-      ],
-      "lat": 38.679656,
-      "lon": 39.206092,
-      "mc_x": 2019,
-      "mc_y": 75,
-      "mc_z": -193,
-      "official_area_m2": 21433,
-      "verification_source": "Google Hybrid z=17 + Foto + Yapı İşleri (21.433 m²)"
-    },
-    "osm_1396716479": {
-      "building_id": "osm_1396716479",
-      "name": "Diş Hekimliği Fakültesi ve Hastanesi",
-      "hero_label": "Dis Hekimligi Fak.",
+      "scene_index": 34,
+      "name": "Tıp Fakültesi Dekanlık & Ek Bina",
+      "hero_label": "Tip Fak. Dekanlik",
       "archetype": "hero_faculty",
       "floors": 4,
       "floor_h": 5,
       "campus_zone": "Sağlık / Hastane Kampüsü",
       "tags": [
-        "dis_hekimligi_fakultesi",
+        "tip_fakultesi",
+        "dekanlik",
         "fakulte",
-        "dis_hastanesi",
         "saglik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.679047,
-      "lon": 39.206226,
-      "mc_x": 2037,
+      "lat": 38.679636,
+      "lon": 39.206192,
+      "mc_x": 2033,
       "mc_y": 75,
-      "mc_z": -91,
+      "mc_z": -190,
+      "official_area_m2": 21433,
+      "verification_source": "Google Hybrid z=18 ID overlay (#34): Ağız ve Diş Sağlığı Hst. kuzeyindeki kırmızı çatılı beyaz bina + Yapı İşleri (21.433 m²)"
+    },
+    "osm_1396716479": {
+      "building_id": "osm_1396716479",
+      "scene_index": 35,
+      "name": "Fırat Üniversitesi Ağız ve Diş Sağlığı Hastanesi",
+      "hero_label": "Agiz ve Dis Sagligi Hst.",
+      "archetype": "hero_faculty",
+      "floors": 4,
+      "floor_h": 5,
+      "campus_zone": "Sağlık / Hastane Kampüsü",
+      "tags": [
+        "agiz_dis_sagligi_hastanesi",
+        "dis_hastanesi",
+        "saglik",
+        "saglik_kampusu",
+        "kaynak:google_hybrid_z18",
+        "kaynak:firat_resmi"
+      ],
+      "lat": 38.678971,
+      "lon": 39.206289,
+      "mc_x": 2045,
+      "mc_y": 75,
+      "mc_z": -79,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + Foto (FU_PHOTO_13 tabela doğrulamalı)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#35) + FU_PHOTO_13 tabela doğrulamalı"
     },
     "osm_1133586389": {
       "building_id": "osm_1133586389",
-      "name": "Mimarlık Fakültesi",
-      "hero_label": "Mimarlik Fakultesi",
+      "scene_index": 20,
+      "name": "Mimarlık Fakültesi, Enformatik Bölümü ve Yazılım Mühendisliği",
+      "hero_label": "Mimarlik / Yazilim",
       "archetype": "hero_faculty",
       "floors": 4,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
         "mimarlik_fakultesi",
+        "yazilim_muhendisligi",
+        "enformatik",
         "fakulte",
         "modern_mimari",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "kaynak:google_hybrid_z18",
+        "kaynak:firat_resmi"
       ],
-      "lat": 38.674708,
-      "lon": 39.192292,
-      "mc_x": 221,
+      "lat": 38.674647,
+      "lon": 39.192613,
+      "mc_x": 262,
       "mc_y": 75,
-      "mc_z": 633,
+      "mc_z": 643,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + OSM 1133586389 + Drone Foto (FU_PHOTO_09)"
+      "verification_source": "Google Hybrid z=18 (#20, kuzey kanadı Enformatik & Yazılım Müh.) + FU_PHOTO_09 + storyboard"
     },
     "ms_154": {
       "building_id": "ms_154",
-      "name": "Enformatik Bölümü ve Yazılım Mühendisliği",
-      "hero_label": "Enformatik & Yazilim",
-      "archetype": "hero_faculty",
-      "floors": 3,
+      "scene_index": 88,
+      "name": "Mühendislik Kampüsü Lojmanları",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 4,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "enformatik",
-        "yazilim_muhendisligi",
+        "lojman",
+        "konut",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.676197,
-      "lon": 39.191213,
-      "mc_x": 80,
+      "lat": 38.676222,
+      "lon": 39.191198,
+      "mc_x": 78,
       "mc_y": 80,
-      "mc_z": 385,
+      "mc_z": 380,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Mimarlık kuzeyi)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#88): v2 Enformatik/Yazılım hatası düzeltildi"
     },
     "ms_738": {
       "building_id": "ms_738",
-      "name": "Enformatik Bölümü ve Yazılım Mühendisliği",
-      "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 3,
+      "scene_index": 210,
+      "name": "Mühendislik Kampüsü Lojmanları",
+      "hero_label": "Muhendislik Lojmanlari",
+      "archetype": "residential_lojman",
+      "floors": 4,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "enformatik",
-        "yazilim_muhendisligi",
+        "lojman",
+        "konut",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.675823,
+      "lat": 38.675824,
       "lon": 39.190623,
       "mc_x": 3,
       "mc_y": 80,
       "mc_z": 447,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Mimarlık kuzeyi)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#210): v2 Enformatik/Yazılım hatası düzeltildi"
     },
     "ms_1166": {
       "building_id": "ms_1166",
-      "name": "Enformatik Bölümü ve Yazılım Mühendisliği",
+      "scene_index": 274,
+      "name": "Mühendislik Kampüsü Lojmanları",
       "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 3,
+      "archetype": "residential_lojman",
+      "floors": 4,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "enformatik",
-        "yazilim_muhendisligi",
+        "lojman",
+        "konut",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.675651,
       "lon": 39.190141,
@@ -1010,7 +1079,7 @@
       "mc_y": 80,
       "mc_z": 476,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Mimarlık kuzeyi)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#274): v2 Enformatik/Yazılım hatası düzeltildi"
     },
     "ms_431": {
       "building_id": "ms_431",
@@ -1032,7 +1101,8 @@
       "mc_y": 71,
       "mc_z": 906,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Mimarlık güneyi)"
+      "verification_source": "Google Hybrid z=17 (Mimarlık güneyi)",
+      "scene_index": 140
     },
     "ms_1261": {
       "building_id": "ms_1261",
@@ -1049,13 +1119,14 @@
         "muhendislik_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.673745,
-      "lon": 39.189276,
-      "mc_x": -173,
+      "lat": 38.673734,
+      "lon": 39.189234,
+      "mc_x": -178,
       "mc_y": 78,
-      "mc_z": 794,
+      "mc_z": 796,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18",
+      "scene_index": 291
     },
     "ms_734": {
       "building_id": "ms_734",
@@ -1073,83 +1144,19 @@
         "kaynak:google_hybrid",
         "kaynak:kultur_bakanligi"
       ],
-      "lat": 38.672907,
-      "lon": 39.190182,
-      "mc_x": -54,
+      "lat": 38.672946,
+      "lon": 39.190167,
+      "mc_x": -56,
       "mc_y": 75,
-      "mc_z": 934,
+      "mc_z": 927,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + OSM Node + Kültür Bakanlığı Foto (FU_PHOTO_21)"
+      "verification_source": "Google Hybrid z=17 + OSM Node + Kültür Bakanlığı Foto (FU_PHOTO_21)",
+      "scene_index": 208
     },
     "ms_932": {
       "building_id": "ms_932",
-      "name": "Mühendislik Fakültesi",
-      "hero_label": "Muhendislik Fak.",
-      "archetype": "hero_faculty",
-      "floors": 4,
-      "floor_h": 5,
-      "campus_zone": "Mühendislik Kampüsü",
-      "tags": [
-        "muhendislik_fakultesi",
-        "fakulte",
-        "muhendislik_kampusu",
-        "kaynak:google_hybrid"
-      ],
-      "lat": 38.672706,
-      "lon": 39.189023,
-      "mc_x": -206,
-      "mc_y": 75,
-      "mc_z": 968,
-      "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18"
-    },
-    "ms_160": {
-      "building_id": "ms_160",
-      "name": "Mühendislik Fakültesi",
-      "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 4,
-      "floor_h": 5,
-      "campus_zone": "Mühendislik Kampüsü",
-      "tags": [
-        "muhendislik_fakultesi",
-        "fakulte",
-        "muhendislik_kampusu",
-        "kaynak:google_hybrid"
-      ],
-      "lat": 38.673157,
-      "lon": 39.187417,
-      "mc_x": -415,
-      "mc_y": 79,
-      "mc_z": 892,
-      "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18"
-    },
-    "ms_242": {
-      "building_id": "ms_242",
-      "name": "Mühendislik Fakültesi",
-      "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 4,
-      "floor_h": 5,
-      "campus_zone": "Mühendislik Kampüsü",
-      "tags": [
-        "muhendislik_fakultesi",
-        "fakulte",
-        "muhendislik_kampusu",
-        "kaynak:google_hybrid"
-      ],
-      "lat": 38.673186,
-      "lon": 39.187828,
-      "mc_x": -361,
-      "mc_y": 78,
-      "mc_z": 887,
-      "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18"
-    },
-    "ms_1260": {
-      "building_id": "ms_1260",
-      "name": "Bilgisayar Mühendisliği",
+      "scene_index": 249,
+      "name": "Bilgisayar Mühendisliği Bölümü",
       "hero_label": "Bilgisayar Muh.",
       "archetype": "hero_faculty",
       "floors": 4,
@@ -1159,18 +1166,92 @@
         "bilgisayar_muhendisligi",
         "muhendislik_fakultesi",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.672367,
-      "lon": 39.187991,
-      "mc_x": -340,
-      "mc_y": 76,
-      "mc_z": 1024,
+      "lat": 38.672686,
+      "lon": 39.188984,
+      "mc_x": -211,
+      "mc_y": 75,
+      "mc_z": 971,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 ID overlay (#249): v2 #290 swap hatası düzeltildi"
+    },
+    "ms_160": {
+      "building_id": "ms_160",
+      "scene_index": 90,
+      "name": "İnşaat Mühendisliği Bölümü",
+      "hero_label": "Insaat Muh.",
+      "archetype": "hero_faculty",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "insaat_muhendisligi",
+        "muhendislik_fakultesi",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18",
+        "kaynak:firat_insaatmf"
+      ],
+      "lat": 38.673172,
+      "lon": 39.187408,
+      "mc_x": -416,
+      "mc_y": 79,
+      "mc_z": 890,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#90) + FU_PHOTO_44"
+    },
+    "ms_242": {
+      "building_id": "ms_242",
+      "scene_index": 104,
+      "name": "İnşaat Mühendisliği Bölümü",
+      "hero_label": "",
+      "archetype": "hero_faculty",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "insaat_muhendisligi",
+        "muhendislik_fakultesi",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18",
+        "kaynak:firat_insaatmf"
+      ],
+      "lat": 38.673186,
+      "lon": 39.187828,
+      "mc_x": -361,
+      "mc_y": 78,
+      "mc_z": 887,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#104) + FU_PHOTO_44"
+    },
+    "ms_1260": {
+      "building_id": "ms_1260",
+      "scene_index": 290,
+      "name": "Bilgisayar Mühendisliği Güney Ek Blok / Lab",
+      "hero_label": "",
+      "archetype": "hero_faculty",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "bilgisayar_muhendisligi",
+        "laboratuvar",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.672392,
+      "lon": 39.188056,
+      "mc_x": -332,
+      "mc_y": 76,
+      "mc_z": 1020,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#290)"
     },
     "ms_585": {
       "building_id": "ms_585",
+      "scene_index": 176,
       "name": "Elektrik-Elektronik Mühendisliği",
       "hero_label": "Elektrik-Elektronik Muh.",
       "archetype": "hero_faculty",
@@ -1181,51 +1262,55 @@
         "elektrik_elektronik_muh",
         "muhendislik_fakultesi",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.674886,
-      "lon": 39.186641,
-      "mc_x": -516,
+      "lat": 38.674875,
+      "lon": 39.186629,
+      "mc_x": -518,
       "mc_y": 83,
-      "mc_z": 603,
+      "mc_z": 605,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 ID overlay (#176)"
     },
     "ms_755": {
       "building_id": "ms_755",
-      "name": "Elektrik-Elektronik Mühendisliği",
+      "scene_index": 212,
+      "name": "Mühendislik Fakültesi Bölüm Blokları",
       "hero_label": "",
-      "archetype": "hero_faculty",
+      "archetype": "academic_muhendislik",
       "floors": 3,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "elektrik_elektronik_muh",
         "muhendislik_fakultesi",
+        "derslik",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.674308,
-      "lon": 39.187777,
-      "mc_x": -368,
+      "lat": 38.674305,
+      "lon": 39.187746,
+      "mc_x": -372,
       "mc_y": 81,
       "mc_z": 700,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 ID overlay (#212): v2 Elektrik-Elektronik etiketi düzeltildi"
     },
     "ms_1475": {
       "building_id": "ms_1475",
-      "name": "Elektrik-Elektronik Mühendisliği",
+      "scene_index": 333,
+      "name": "Mühendislik Fakültesi Bölüm Blokları",
       "hero_label": "",
-      "archetype": "hero_faculty",
+      "archetype": "academic_muhendislik",
       "floors": 3,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "elektrik_elektronik_muh",
         "muhendislik_fakultesi",
+        "derslik",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.674475,
       "lon": 39.187965,
@@ -1233,21 +1318,23 @@
       "mc_y": 81,
       "mc_z": 672,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 ID overlay (#333): v2 Elektrik-Elektronik etiketi düzeltildi"
     },
     "ms_278": {
       "building_id": "ms_278",
-      "name": "Fırat Üniversitesi Misafirhanesi",
-      "hero_label": "Misafirhane",
-      "archetype": "hero_faculty",
-      "floors": 3,
+      "scene_index": 108,
+      "name": "Fırat Üniversitesi Santral / Giriş Hizmet Binası",
+      "hero_label": "",
+      "archetype": "utility_small",
+      "floors": 2,
       "floor_h": 5,
-      "campus_zone": "Mühendislik Kampüsü",
+      "campus_zone": "Rektörlük Kampüsü",
       "tags": [
-        "misafirhane",
-        "konaklama",
-        "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "santral",
+        "hizmet_binasi",
+        "rektorluk_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.677665,
       "lon": 39.198432,
@@ -1255,43 +1342,47 @@
       "mc_y": 76,
       "mc_z": 139,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 düzeltme (#108): 38.67766, 39.19843 (Ana Giriş yakını; Misafirhane #284 olarak taşındı)"
     },
     "ms_1523": {
       "building_id": "ms_1523",
-      "name": "Sare Ana KYK Kız Öğrenci Yurdu",
-      "hero_label": "Sare Ana KYK Yurdu",
-      "archetype": "residential_lojman",
-      "floors": 4,
+      "scene_index": 349,
+      "name": "Mühendislik Fakültesi Merkez Blokları",
+      "hero_label": "Muhendislik Merkez",
+      "archetype": "hero_faculty",
+      "floors": 3,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "kyk_yurdu",
-        "ogrenci_yurdu",
+        "muhendislik_fakultesi",
+        "merkez_blok",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.673988,
-      "lon": 39.186259,
-      "mc_x": -566,
+      "lat": 38.673967,
+      "lon": 39.186231,
+      "mc_x": -570,
       "mc_y": 83,
-      "mc_z": 753,
+      "mc_z": 757,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 ID overlay (#349): v2 Sare Ana KYK hatası düzeltildi"
     },
     "ms_1211": {
       "building_id": "ms_1211",
-      "name": "Sare Ana KYK Kız Öğrenci Yurdu",
+      "scene_index": 282,
+      "name": "Mühendislik Fakültesi Derslik / Ek Blok",
       "hero_label": "",
-      "archetype": "residential_lojman",
-      "floors": 4,
+      "archetype": "academic_muhendislik",
+      "floors": 2,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "kyk_yurdu",
-        "ogrenci_yurdu",
+        "muhendislik_fakultesi",
+        "ek_blok",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.67372,
       "lon": 39.185527,
@@ -1299,65 +1390,70 @@
       "mc_y": 83,
       "mc_z": 798,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 ID overlay (#282): v2 Sare Ana KYK hatası düzeltildi"
     },
     "ms_34": {
       "building_id": "ms_34",
-      "name": "İlahiyat Fakültesi",
-      "hero_label": "Ilahiyat Fakultesi",
+      "scene_index": 66,
+      "name": "İlahiyat Fakültesi & TÖMER",
+      "hero_label": "Ilahiyat Fak. & TOMER",
       "archetype": "hero_faculty",
       "floors": 4,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
         "ilahiyat_fakultesi",
+        "tomer",
         "fakulte",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.679185,
-      "lon": 39.188535,
-      "mc_x": -269,
+      "lat": 38.679231,
+      "lon": 39.188611,
+      "mc_x": -259,
       "mc_y": 92,
-      "mc_z": -114,
+      "mc_z": -122,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Fubit MTB Parkuru yanı)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#66): İlahiyat Fak. ve TÖMER"
     },
     "ms_1506": {
       "building_id": "ms_1506",
-      "name": "İlahiyat Fakültesi",
+      "scene_index": 344,
+      "name": "İlahiyat Fakültesi Kafeteryası ve Batı Blok",
       "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 4,
-      "floor_h": 5,
-      "campus_zone": "Mühendislik Kampüsü",
-      "tags": [
-        "ilahiyat_fakultesi",
-        "fakulte",
-        "muhendislik_kampusu",
-        "kaynak:google_hybrid"
-      ],
-      "lat": 38.678949,
-      "lon": 39.187221,
-      "mc_x": -440,
-      "mc_y": 94,
-      "mc_z": -75,
-      "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Fubit MTB Parkuru yanı)"
-    },
-    "ms_1485": {
-      "building_id": "ms_1485",
-      "name": "Eczacılık Fakültesi",
-      "hero_label": "Eczacilik Fakultesi",
       "archetype": "hero_faculty",
       "floors": 3,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "eczacilik_fakultesi",
-        "fakulte",
+        "ilahiyat_fakultesi",
+        "kafeterya",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.678934,
+      "lon": 39.18728,
+      "mc_x": -433,
+      "mc_y": 94,
+      "mc_z": -72,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#344)"
+    },
+    "ms_1485": {
+      "building_id": "ms_1485",
+      "scene_index": 336,
+      "name": "Gönül İhsan Tangülü İlkokulu",
+      "hero_label": "Gonul Ihsan Tangulu Ilk.",
+      "archetype": "academic_muhendislik",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Kampüs Çevresi (Eğitim)",
+      "tags": [
+        "ilkokul",
+        "kampus_disi",
+        "egitim",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.677671,
       "lon": 39.188306,
@@ -1365,21 +1461,24 @@
       "mc_y": 89,
       "mc_z": 138,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (İlahiyat güneyi)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#336): v2 Eczacılık hatası düzeltildi"
     },
     "ms_778": {
       "building_id": "ms_778",
-      "name": "Eczacılık Fakültesi",
+      "scene_index": 217,
+      "name": "Üniversite Mahallesi Lojmanları",
       "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 3,
+      "archetype": "residential_lojman",
+      "floors": 4,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "eczacilik_fakultesi",
-        "fakulte",
+        "lojman",
+        "konut",
+        "universite_mahallesi",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.677162,
       "lon": 39.188823,
@@ -1387,65 +1486,73 @@
       "mc_y": 86,
       "mc_z": 223,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (İlahiyat güneyi)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#217): v2 Eczacılık hatası düzeltildi"
     },
     "ms_422": {
       "building_id": "ms_422",
-      "name": "Eczacılık Fakültesi",
-      "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 3,
+      "scene_index": 137,
+      "name": "Üniversite Mahallesi Lojmanları",
+      "hero_label": "Univ. Mah. Lojmanlari",
+      "archetype": "residential_lojman",
+      "floors": 4,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "eczacilik_fakultesi",
-        "fakulte",
+        "lojman",
+        "konut",
+        "universite_mahallesi",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.677237,
-      "lon": 39.190135,
+      "lat": 38.67724,
+      "lon": 39.190134,
       "mc_x": -61,
       "mc_y": 84,
-      "mc_z": 211,
+      "mc_z": 210,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (İlahiyat güneyi)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#137): v2 Eczacılık hatası düzeltildi"
     },
     "ms_550": {
       "building_id": "ms_550",
-      "name": "Eczacılık Fakültesi",
+      "scene_index": 167,
+      "name": "Üniversite Mahallesi Lojmanları",
       "hero_label": "",
-      "archetype": "hero_faculty",
-      "floors": 3,
+      "archetype": "residential_lojman",
+      "floors": 4,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "eczacilik_fakultesi",
-        "fakulte",
+        "lojman",
+        "konut",
+        "universite_mahallesi",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
-      "lat": 38.676979,
-      "lon": 39.189333,
-      "mc_x": -165,
+      "lat": 38.676997,
+      "lon": 39.189322,
+      "mc_x": -167,
       "mc_y": 84,
-      "mc_z": 254,
+      "mc_z": 251,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (İlahiyat güneyi)"
+      "verification_source": "Google Hybrid z=18 ID overlay (#167): v2 Eczacılık hatası düzeltildi"
     },
     "ms_530": {
       "building_id": "ms_530",
-      "name": "Fırat Anaokulu",
-      "hero_label": "Firat Anaokulu",
-      "archetype": "utility_small",
+      "scene_index": 161,
+      "name": "İlahiyat Fakültesi Doğu Ek Binaları",
+      "hero_label": "",
+      "archetype": "academic_muhendislik",
       "floors": 2,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "anaokulu",
-        "egitim",
+        "ilahiyat_fakultesi",
+        "ek_bina",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.678962,
       "lon": 39.189509,
@@ -1453,21 +1560,23 @@
       "mc_y": 89,
       "mc_z": -77,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 ID overlay (#161): v2 Anaokulu hatası düzeltildi"
     },
     "ms_910": {
       "building_id": "ms_910",
-      "name": "Fırat Anaokulu",
+      "scene_index": 244,
+      "name": "İlahiyat Fakültesi Doğu Ek Binaları",
       "hero_label": "",
-      "archetype": "utility_small",
+      "archetype": "academic_muhendislik",
       "floors": 2,
       "floor_h": 5,
       "campus_zone": "Mühendislik Kampüsü",
       "tags": [
-        "anaokulu",
-        "egitim",
+        "ilahiyat_fakultesi",
+        "ek_bina",
         "muhendislik_kampusu",
-        "kaynak:google_hybrid"
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
       ],
       "lat": 38.678962,
       "lon": 39.189806,
@@ -1475,7 +1584,7 @@
       "mc_y": 89,
       "mc_z": -77,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17"
+      "verification_source": "Google Hybrid z=18 ID overlay (#244): v2 Anaokulu hatası düzeltildi"
     },
     "ms_930": {
       "building_id": "ms_930",
@@ -1491,13 +1600,14 @@
         "muhendislik_kampusu",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.672914,
-      "lon": 39.182513,
-      "mc_x": -1054,
+      "lat": 38.672993,
+      "lon": 39.182479,
+      "mc_x": -1059,
       "mc_y": 81,
-      "mc_z": 933,
+      "mc_z": 920,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Stadyum güneybatısı)"
+      "verification_source": "Google Hybrid z=17 (Stadyum güneybatısı)",
+      "scene_index": 247
     },
     "ms_297": {
       "building_id": "ms_297",
@@ -1514,13 +1624,14 @@
         "bati_kampus",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681909,
-      "lon": 39.177119,
-      "mc_x": -1757,
+      "lat": 38.681893,
+      "lon": 39.177101,
+      "mc_x": -1760,
       "mc_y": 122,
-      "mc_z": -569,
+      "mc_z": -567,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (FYTRONIX / Tekno Cafe) + OSM + Foto (FU_PHOTO_11)"
+      "verification_source": "Google Hybrid z=17 (FYTRONIX / Tekno Cafe) + OSM + Foto (FU_PHOTO_11)",
+      "scene_index": 112
     },
     "osm_775607805": {
       "building_id": "osm_775607805",
@@ -1543,7 +1654,8 @@
       "mc_y": 125,
       "mc_z": -592,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (FYTRONIX / Tekno Cafe) + OSM + Foto (FU_PHOTO_11)"
+      "verification_source": "Google Hybrid z=17 (FYTRONIX / Tekno Cafe) + OSM + Foto (FU_PHOTO_11)",
+      "scene_index": 17
     },
     "osm_1396845103": {
       "building_id": "osm_1396845103",
@@ -1559,13 +1671,14 @@
         "bati_kampus",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681123,
-      "lon": 39.179541,
-      "mc_x": -1442,
+      "lat": 38.681156,
+      "lon": 39.179546,
+      "mc_x": -1441,
       "mc_y": 123,
-      "mc_z": -438,
+      "mc_z": -443,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 (Teknokent güneyindeki V-planlı modern bina)"
+      "verification_source": "Google Hybrid z=17 (Teknokent güneyindeki V-planlı modern bina)",
+      "scene_index": 52
     },
     "osm_775607806": {
       "building_id": "osm_775607806",
@@ -1582,12 +1695,13 @@
         "kaynak:google_hybrid"
       ],
       "lat": 38.682592,
-      "lon": 39.175483,
+      "lon": 39.175484,
       "mc_x": -1971,
       "mc_y": 126,
       "mc_z": -683,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları",
+      "scene_index": 18
     },
     "osm_775607807": {
       "building_id": "osm_775607807",
@@ -1609,7 +1723,8 @@
       "mc_y": 127,
       "mc_z": -664,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları",
+      "scene_index": 19
     },
     "ms_17": {
       "building_id": "ms_17",
@@ -1625,13 +1740,14 @@
         "duzeltildi",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681706,
-      "lon": 39.17499,
-      "mc_x": -2035,
+      "lat": 38.681689,
+      "lon": 39.175051,
+      "mc_x": -2027,
       "mc_y": 126,
-      "mc_z": -535,
+      "mc_z": -532,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları",
+      "scene_index": 62
     },
     "ms_499": {
       "building_id": "ms_499",
@@ -1647,13 +1763,14 @@
         "duzeltildi",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.682004,
-      "lon": 39.174493,
-      "mc_x": -2100,
+      "lat": 38.682031,
+      "lon": 39.174504,
+      "mc_x": -2098,
       "mc_y": 128,
-      "mc_z": -585,
+      "mc_z": -590,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları",
+      "scene_index": 155
     },
     "ms_1078": {
       "building_id": "ms_1078",
@@ -1669,13 +1786,14 @@
         "duzeltildi",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681357,
-      "lon": 39.174948,
+      "lat": 38.681385,
+      "lon": 39.174949,
       "mc_x": -2040,
       "mc_y": 126,
-      "mc_z": -477,
+      "mc_z": -482,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları",
+      "scene_index": 265
     },
     "osm_775602397": {
       "building_id": "osm_775602397",
@@ -1697,7 +1815,8 @@
       "mc_y": 126,
       "mc_z": -463,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları",
+      "scene_index": 14
     },
     "ms_625": {
       "building_id": "ms_625",
@@ -1713,13 +1832,762 @@
         "duzeltildi",
         "kaynak:google_hybrid"
       ],
-      "lat": 38.681067,
-      "lon": 39.175427,
-      "mc_x": -1978,
+      "lat": 38.681031,
+      "lon": 39.175405,
+      "mc_x": -1981,
       "mc_y": 127,
-      "mc_z": -429,
+      "mc_z": -423,
       "official_area_m2": null,
-      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları"
+      "verification_source": "Google Hybrid z=17 + ESRI z=18 düzeltme: Teknokent dışındaki apartman blokları",
+      "scene_index": 186
+    },
+    "ms_1480": {
+      "building_id": "ms_1480",
+      "scene_index": 335,
+      "name": "Sosyal Bilimler Enstitüsü / FÜBAP Ek Blok",
+      "hero_label": "",
+      "archetype": "academic_rektorluk",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Rektörlük Kampüsü",
+      "tags": [
+        "sosyal_bilimler_enstitusu",
+        "fubap",
+        "ek_blok",
+        "rektorluk_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.68036,
+      "lon": 39.200556,
+      "mc_x": 1298,
+      "mc_y": 82,
+      "mc_z": -311,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#335): #36 ile #38 arası ek blok"
+    },
+    "ms_1177": {
+      "building_id": "ms_1177",
+      "scene_index": 275,
+      "name": "Fırat Üniversitesi Sosyal Tesis",
+      "hero_label": "Sosyal Tesis",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 5,
+      "campus_zone": "Rektörlük Kampüsü",
+      "tags": [
+        "sosyal_tesis",
+        "yeme_icme",
+        "rektorluk_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.679542,
+      "lon": 39.200841,
+      "mc_x": 1335,
+      "mc_y": 79,
+      "mc_z": -174,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#275): Enformatik Birimi doğusundaki Sosyal Tesis"
+    },
+    "osm_1353144284": {
+      "building_id": "osm_1353144284",
+      "scene_index": 29,
+      "name": "Fırat Üniversitesi Gündüz Bakımevi",
+      "hero_label": "Gunduz Bakimevi",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 4,
+      "campus_zone": "Rektörlük Kampüsü",
+      "tags": [
+        "gunduz_bakimevi",
+        "kres",
+        "cocuk",
+        "rektorluk_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.681849,
+      "lon": 39.20219,
+      "mc_x": 1511,
+      "mc_y": 85,
+      "mc_z": -559,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#29): Fırat Üniversitesi Gündüz Bakımevi"
+    },
+    "osm_1396716495": {
+      "building_id": "osm_1396716495",
+      "scene_index": 41,
+      "name": "Fırat Üniversitesi Gündüz Bakımevi",
+      "hero_label": "",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 4,
+      "campus_zone": "Rektörlük Kampüsü",
+      "tags": [
+        "gunduz_bakimevi",
+        "kres",
+        "rektorluk_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.681844,
+      "lon": 39.201855,
+      "mc_x": 1467,
+      "mc_y": 85,
+      "mc_z": -558,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#41)"
+    },
+    "osm_1396716496": {
+      "building_id": "osm_1396716496",
+      "scene_index": 42,
+      "name": "Fırat Üniversitesi Gündüz Bakımevi",
+      "hero_label": "",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 4,
+      "campus_zone": "Rektörlük Kampüsü",
+      "tags": [
+        "gunduz_bakimevi",
+        "kres",
+        "rektorluk_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.682153,
+      "lon": 39.202528,
+      "mc_x": 1555,
+      "mc_y": 86,
+      "mc_z": -610,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#42)"
+    },
+    "osm_1396716501": {
+      "building_id": "osm_1396716501",
+      "scene_index": 47,
+      "name": "F.Ü. Hastanesi Parkı Hizmet Binası",
+      "hero_label": "",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 4,
+      "campus_zone": "Sağlık / Hastane Kampüsü",
+      "tags": [
+        "hastane_parki",
+        "hizmet_binasi",
+        "saglik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.682257,
+      "lon": 39.203235,
+      "mc_x": 1647,
+      "mc_y": 85,
+      "mc_z": -627,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#47): F.Ü. Hastanesi Üniversitesi Parkı kuzey yapısı"
+    },
+    "ms_334": {
+      "building_id": "ms_334",
+      "scene_index": 119,
+      "name": "Diş Hekimliği Fakültesi (Doğu Blok)",
+      "hero_label": "",
+      "archetype": "hero_faculty",
+      "floors": 4,
+      "floor_h": 5,
+      "campus_zone": "Sağlık / Hastane Kampüsü",
+      "tags": [
+        "dis_hekimligi_fakultesi",
+        "fakulte",
+        "saglik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.679607,
+      "lon": 39.205354,
+      "mc_x": 1923,
+      "mc_y": 76,
+      "mc_z": -185,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#119): Diş Hekimliği Fak. doğu bloğu"
+    },
+    "osm_574057185": {
+      "building_id": "osm_574057185",
+      "scene_index": 1,
+      "name": "Harput KYK Kız Öğrenci Yurdu",
+      "hero_label": "Harput KYK Yurdu",
+      "archetype": "residential_lojman",
+      "floors": 5,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "harput_kyk",
+        "kyk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18",
+        "kaynak:youtube_drone",
+        "kaynak:eyurtlar_kyk"
+      ],
+      "lat": 38.677009,
+      "lon": 39.183621,
+      "mc_x": -910,
+      "mc_y": 96,
+      "mc_z": 249,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 (#1) + YT drone (FU_VID_01) + eYurtlar (FU_PHOTO_43)"
+    },
+    "osm_574057186": {
+      "building_id": "osm_574057186",
+      "scene_index": 2,
+      "name": "Harput KYK Kız Öğrenci Yurdu",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 5,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "harput_kyk",
+        "kyk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18",
+        "kaynak:youtube_drone"
+      ],
+      "lat": 38.676507,
+      "lon": 39.18294,
+      "mc_x": -999,
+      "mc_y": 96,
+      "mc_z": 333,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 (#2) + YT drone (FU_VID_01)"
+    },
+    "osm_574057187": {
+      "building_id": "osm_574057187",
+      "scene_index": 3,
+      "name": "Harput KYK Kız Öğrenci Yurdu",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 5,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "harput_kyk",
+        "kyk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18",
+        "kaynak:youtube_drone"
+      ],
+      "lat": 38.676265,
+      "lon": 39.183444,
+      "mc_x": -933,
+      "mc_y": 94,
+      "mc_z": 373,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 (#3) + YT drone (FU_VID_01)"
+    },
+    "ms_412": {
+      "building_id": "ms_412",
+      "scene_index": 135,
+      "name": "Harput KYK Kız Öğrenci Yurdu (İdari/Konferans Blok)",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "harput_kyk",
+        "kyk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18",
+        "kaynak:youtube_drone"
+      ],
+      "lat": 38.676732,
+      "lon": 39.184143,
+      "mc_x": -842,
+      "mc_y": 93,
+      "mc_z": 295,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 (#135) + YT drone (FU_VID_01)"
+    },
+    "ms_719": {
+      "building_id": "ms_719",
+      "scene_index": 203,
+      "name": "Sare Ana KYK Kız Öğrenci Yurdu",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 5,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "sare_ana_kyk",
+        "kyk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18",
+        "kaynak:eyurtlar_kyk"
+      ],
+      "lat": 38.675126,
+      "lon": 39.184046,
+      "mc_x": -854,
+      "mc_y": 87,
+      "mc_z": 563,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 (#203) + eYurtlar (FU_PHOTO_42)"
+    },
+    "ms_760": {
+      "building_id": "ms_760",
+      "scene_index": 214,
+      "name": "Sare Ana KYK Kız Öğrenci Yurdu",
+      "hero_label": "Sare Ana KYK Yurdu",
+      "archetype": "residential_lojman",
+      "floors": 5,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "sare_ana_kyk",
+        "kyk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18",
+        "kaynak:eyurtlar_kyk"
+      ],
+      "lat": 38.675315,
+      "lon": 39.184775,
+      "mc_x": -759,
+      "mc_y": 87,
+      "mc_z": 532,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 (#214) + eYurtlar (FU_PHOTO_42) — v2 #349 hatası düzeltildi"
+    },
+    "ms_220": {
+      "building_id": "ms_220",
+      "scene_index": 100,
+      "name": "Sare Ana KYK Kız Öğrenci Yurdu",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 5,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "sare_ana_kyk",
+        "kyk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.674856,
+      "lon": 39.184767,
+      "mc_x": -760,
+      "mc_y": 86,
+      "mc_z": 609,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 (#100)"
+    },
+    "ms_1492": {
+      "building_id": "ms_1492",
+      "scene_index": 337,
+      "name": "Sare Ana KYK Kız Öğrenci Yurdu",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 5,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "sare_ana_kyk",
+        "kyk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.674799,
+      "lon": 39.183998,
+      "mc_x": -861,
+      "mc_y": 86,
+      "mc_z": 618,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 (#337)"
+    },
+    "ms_584": {
+      "building_id": "ms_584",
+      "scene_index": 175,
+      "name": "Fırat Üniversitesi Öğrenci Yurt Blokları (İlahiyat Güneyi)",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 4,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "ogrenci_yurdu",
+        "yurt",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.676064,
+      "lon": 39.184958,
+      "mc_x": -735,
+      "mc_y": 90,
+      "mc_z": 407,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#175)"
+    },
+    "ms_471": {
+      "building_id": "ms_471",
+      "scene_index": 148,
+      "name": "Fırat Üniversitesi Öğrenci Yurt Blokları (İlahiyat Güneyi)",
+      "hero_label": "",
+      "archetype": "residential_lojman",
+      "floors": 4,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "ogrenci_yurdu",
+        "yurt",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.676001,
+      "lon": 39.185463,
+      "mc_x": -670,
+      "mc_y": 90,
+      "mc_z": 417,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#148)"
+    },
+    "ms_121": {
+      "building_id": "ms_121",
+      "scene_index": 84,
+      "name": "Fırat Üniversitesi YK Öğrenci Yurdu",
+      "hero_label": "YK Ogrenci Yurdu",
+      "archetype": "residential_lojman",
+      "floors": 4,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "yk_yurdu",
+        "ogrenci_yurdu",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.673897,
+      "lon": 39.184315,
+      "mc_x": -819,
+      "mc_y": 84,
+      "mc_z": 769,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#84)"
+    },
+    "ms_464": {
+      "building_id": "ms_464",
+      "scene_index": 147,
+      "name": "İlahiyat Fakültesi Camii",
+      "hero_label": "Ilahiyat Camii",
+      "archetype": "utility_small",
+      "floors": 1,
+      "floor_h": 8,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "ilahiyat_camii",
+        "cami",
+        "ibadethane",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.67579,
+      "lon": 39.186134,
+      "mc_x": -582,
+      "mc_y": 87,
+      "mc_z": 453,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#147)"
+    },
+    "ms_1226": {
+      "building_id": "ms_1226",
+      "scene_index": 284,
+      "name": "Fırat Üniversitesi Misafirhanesi",
+      "hero_label": "Misafirhane",
+      "archetype": "hero_faculty",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "misafirhane",
+        "konaklama",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.67568,
+      "lon": 39.187173,
+      "mc_x": -447,
+      "mc_y": 84,
+      "mc_z": 471,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#284): Havuzlu Misafirhane (v2 #108 hatası düzeltildi)"
+    },
+    "ms_341": {
+      "building_id": "ms_341",
+      "scene_index": 120,
+      "name": "Elektrik-Elektronik Mühendisliği",
+      "hero_label": "",
+      "archetype": "hero_faculty",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "elektrik_elektronik_muh",
+        "muhendislik_fakultesi",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.675224,
+      "lon": 39.186535,
+      "mc_x": -530,
+      "mc_y": 84,
+      "mc_z": 547,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#120)"
+    },
+    "ms_690": {
+      "building_id": "ms_690",
+      "scene_index": 196,
+      "name": "Elektrik-Elektronik Mühendisliği",
+      "hero_label": "",
+      "archetype": "hero_faculty",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "elektrik_elektronik_muh",
+        "muhendislik_fakultesi",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.674531,
+      "lon": 39.185788,
+      "mc_x": -627,
+      "mc_y": 84,
+      "mc_z": 663,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#196)"
+    },
+    "ms_108": {
+      "building_id": "ms_108",
+      "scene_index": 81,
+      "name": "Mühendislik Fakültesi Bölüm Blokları",
+      "hero_label": "",
+      "archetype": "academic_muhendislik",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "muhendislik_fakultesi",
+        "derslik",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.674399,
+      "lon": 39.187336,
+      "mc_x": -426,
+      "mc_y": 82,
+      "mc_z": 685,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#81)"
+    },
+    "ms_1252": {
+      "building_id": "ms_1252",
+      "scene_index": 287,
+      "name": "Mühendislik Fakültesi Bölüm Blokları",
+      "hero_label": "",
+      "archetype": "academic_muhendislik",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "muhendislik_fakultesi",
+        "derslik",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.674732,
+      "lon": 39.188358,
+      "mc_x": -292,
+      "mc_y": 80,
+      "mc_z": 629,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#287)"
+    },
+    "ms_1320": {
+      "building_id": "ms_1320",
+      "scene_index": 307,
+      "name": "Jeoloji Mühendisliği Bölümü",
+      "hero_label": "Jeoloji Muh.",
+      "archetype": "hero_faculty",
+      "floors": 3,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "jeoloji_muhendisligi",
+        "muhendislik_fakultesi",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.673159,
+      "lon": 39.186045,
+      "mc_x": -594,
+      "mc_y": 81,
+      "mc_z": 892,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#307)"
+    },
+    "ms_746": {
+      "building_id": "ms_746",
+      "scene_index": 211,
+      "name": "Müze'nin Kahvesi",
+      "hero_label": "Muzenin Kahvesi",
+      "archetype": "utility_small",
+      "floors": 1,
+      "floor_h": 4,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "kafe",
+        "sosyal",
+        "muze_cevresi",
+        "muhendislik_kampusu",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.673311,
+      "lon": 39.190651,
+      "mc_x": 7,
+      "mc_y": 74,
+      "mc_z": 866,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#211)"
+    },
+    "ms_954": {
+      "building_id": "ms_954",
+      "scene_index": 251,
+      "name": "Eczacılık Fakültesi",
+      "hero_label": "Eczacilik Fakultesi",
+      "archetype": "hero_faculty",
+      "floors": 4,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "eczacilik_fakultesi",
+        "fakulte",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18",
+        "kaynak:firat_eczacilikf",
+        "kaynak:youtube_hd"
+      ],
+      "lat": 38.677933,
+      "lon": 39.188541,
+      "mc_x": -268,
+      "mc_y": 90,
+      "mc_z": 95,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#251) + FU_PHOTO_45 + FU_VID_24"
+    },
+    "ms_641": {
+      "building_id": "ms_641",
+      "scene_index": 189,
+      "name": "Fırat Anaokulu",
+      "hero_label": "Firat Anaokulu",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "anaokulu",
+        "cocuk",
+        "egitim",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.678176,
+      "lon": 39.18905,
+      "mc_x": -202,
+      "mc_y": 90,
+      "mc_z": 54,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#189): dairesel anaokulu kampüsü (v2 #161/#244 düzeltildi)"
+    },
+    "ms_12": {
+      "building_id": "ms_12",
+      "scene_index": 60,
+      "name": "Fırat Anaokulu",
+      "hero_label": "",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "anaokulu",
+        "cocuk",
+        "egitim",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.678134,
+      "lon": 39.189306,
+      "mc_x": -169,
+      "mc_y": 89,
+      "mc_z": 61,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#60)"
+    },
+    "ms_661": {
+      "building_id": "ms_661",
+      "scene_index": 190,
+      "name": "Fırat Anaokulu",
+      "hero_label": "",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "anaokulu",
+        "cocuk",
+        "egitim",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.678354,
+      "lon": 39.189448,
+      "mc_x": -150,
+      "mc_y": 90,
+      "mc_z": 24,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#190)"
+    },
+    "ms_123": {
+      "building_id": "ms_123",
+      "scene_index": 86,
+      "name": "Fırat Anaokulu",
+      "hero_label": "",
+      "archetype": "utility_small",
+      "floors": 2,
+      "floor_h": 5,
+      "campus_zone": "Mühendislik Kampüsü",
+      "tags": [
+        "anaokulu",
+        "cocuk",
+        "egitim",
+        "muhendislik_kampusu",
+        "duzeltildi",
+        "kaynak:google_hybrid_z18"
+      ],
+      "lat": 38.6785,
+      "lon": 39.189464,
+      "mc_x": -148,
+      "mc_y": 90,
+      "mc_z": 0,
+      "official_area_m2": null,
+      "verification_source": "Google Hybrid z=18 ID overlay (#86)"
     }
   }
 }

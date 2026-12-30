@@ -1,0 +1,27 @@
+{
+  "layer_id": "google_hybrid_z18_nw_teknokent_ges",
+  "projection": "EPSG:3857",
+  "zoom": 18,
+  "x0": 159596,
+  "y0": 100480,
+  "x1": 159609,
+  "y1": 100487,
+  "bbox_req": {
+    "lat_s": 38.6775,
+    "lon_w": 39.1725,
+    "lat_n": 38.6855,
+    "lon_e": 39.1905
+  },
+  "width": 3584,
+  "height": 2048,
+  "tiles_ok": 112,
+  "tiles_total": 112,
+  "file_size_bytes": 2793268,
+  "local_file": "reference_data/maps/google_hybrid_z18_nw_teknokent_ges.jpg",
+  "tile_bounds_ll": {
+    "lat_top": 38.685509760012,
+    "lat_bot": 38.67693344463792,
+    "lon_left": 39.1717529296875,
+    "lon_right": 39.19097900390625
+  }
+}

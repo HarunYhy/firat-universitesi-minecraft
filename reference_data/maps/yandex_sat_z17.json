@@ -1,0 +1,21 @@
+{
+  "layer_id": "yandex_sat_z17",
+  "projection": "EPSG:3395",
+  "zoom": 17,
+  "x0": 79798,
+  "y0": 50326,
+  "x1": 79811,
+  "y1": 50334,
+  "bbox_req": {
+    "lat_s": 38.6705,
+    "lon_w": 39.172,
+    "lat_n": 38.6865,
+    "lon_e": 39.2085
+  },
+  "width": 3584,
+  "height": 2304,
+  "tiles_ok": 126,
+  "tiles_total": 126,
+  "file_size_bytes": 3063513,
+  "local_file": "reference_data/maps/yandex_sat_z17.jpg"
+}

@@ -1,0 +1,51 @@
+{
+  "source_url": "https://www.roamuni.com/firat/duraklar/",
+  "fetched_at": "2026-12-30",
+  "stops_extracted": [
+    {
+      "heading": "Fakülteler arası yürüyüş3Eğitim Fakültesi A Blok5Teknoloji Fakültesi B Blok · Kariyer Merkezi197 m · ≈ 2 dkRotayı haritada görKrokide 5 numaralı işaret, 3 numaralı işaretin kuzeydoğusunda.Mesafeler simülasyondaki yaya yolları üzerinden ölçüldü. Süre hesabı dakikada 84 metreye dayanır.Diğer 27 durak çiftini görMesafeler ilk duraktan ikinciye doğru hesaplandı. Varış durağını seçerek iki nokta arasındaki rotayı açabilirsin.1 · Murad Camii5 · Teknoloji Fakültesi B Blok · Kariyer Merkezi264 m · ≈ 3 dk2 · Kütüphane359 m · ≈ 4 dk3 · Eğitim Fakültesi A Blok411 m · ≈ 5 dk4 · Eğitim Fakültesi B Blok489 m · ≈ 6 dk6 · Spor salonunun güneyindeki yapı547 m · ≈ 7 dk7 · Spor salonu731 m · ≈ 9 dk8 · Mimarlık Fakültesi1.237 m · ≈ 15 dk2 · Kütüphane5 · Teknoloji Fakültesi B Blok · Kariyer Merkezi144 m · ≈ 2 dk3 · Eğitim Fakültesi A Blok151 m · ≈ 2 dk4 · Eğitim Fakültesi B Blok259 m · ≈ 3 dk6 · Spor salonunun güneyindeki yapı317 m · ≈ 4 dk7 · Spor salonu666 m · ≈ 8 dk8 · Mimarlık Fakültesi1.255 m · ≈ 15 dk3 · Eğitim Fakültesi A Blok4 · Eğitim Fakültesi B Blok214 m · ≈ 3 dk6 · Spor salonunun güneyindeki yapı263 m · ≈ 3 dk7 · Spor salonu546 m · ≈ 7 dk8 · Mimarlık Fakültesi1.209 m · ≈ 14 dk4 · Eğitim Fakültesi B Blok6 · Spor salonunun güneyindeki yapı66 m · 1 dk’dan az5 · Teknoloji Fakültesi B Blok · Kariyer Merkezi232 m · ≈ 3 dk7 · Spor salonu455 m · ≈ 5 dk8 · Mimarlık Fakültesi1.399 m · ≈ 17 dk5 · Teknoloji Fakültesi B Blok · Kariyer Merkezi6 · Spor salonunun güneyindeki yapı290 m · ≈ 3 dk7 · Spor salonu568 m · ≈ 7 dk8 · Mimarlık Fakültesi1.304 m · ≈ 16 dk6 · Spor salonunun güneyindeki yapı7 · Spor salonu400 m · ≈ 5 dk8 · Mimarlık Fakültesi1.442 m · ≈ 17 dk7 · Spor salonu8 · Mimarlık Fakültesi1.713 m · ≈ 20 dkMerkez Yerleşke · Krokiden yola çık",
+      "snippet": "Eğitim Fakültesi A Blok"
+    },
+    {
+      "heading": "Girişten hangi duraklara daha kısa sürede yürünür?",
+      "snippet": "3B modelde dakikada 84 m hızla tahmini süreler. Rotalar açık alanlardan geçebilir. Gerçek geçişler farklı olabilir."
+    },
+    {
+      "heading": "Kütüphane nerede?",
+      "snippet": "Caminin batısında, Eğitim Fakültesi A Blok’un doğusunda."
+    },
+    {
+      "heading": "Murad Camii",
+      "snippet": "Kurumun bina bilgisi"
+    },
+    {
+      "heading": "Kütüphane",
+      "snippet": "Girişin kuzeybatısında · kuş uçuşu ≈ 370 m"
+    },
+    {
+      "heading": "Eğitim Fakültesi A Blok",
+      "snippet": "Girişin kuzeybatısında · kuş uçuşu ≈ 460 m"
+    },
+    {
+      "heading": "Eğitim Fakültesi B Blok",
+      "snippet": "Kurumun bina bilgisi"
+    },
+    {
+      "heading": "Teknoloji Fakültesi B Blok · Kariyer Merkezi",
+      "snippet": "Kurumun bina bilgisi"
+    },
+    {
+      "heading": "Spor salonunun güneyindeki yapı",
+      "snippet": "Girişin kuzeybatısında · kuş uçuşu ≈ 620 m"
+    },
+    {
+      "heading": "Spor salonu",
+      "snippet": "Girişin kuzeybatısında · kuş uçuşu ≈ 795 m"
+    },
+    {
+      "heading": "Mimarlık Fakültesi",
+      "snippet": "Girişin güneybatısında · kuş uçuşu ≈ 590 m"
+    }
+  ],
+  "jsonld_count": 1
+}
