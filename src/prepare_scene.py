@@ -643,6 +643,31 @@ def main() -> None:
             b["floors"] = 4 if area > 1000 else 3
             b["floor_h"] = 5
 
+    # Apply visually & satellite-verified landmark overrides (verified_landmarks.json)
+    vl_paths = [
+        os.path.join(DATA_DIR, "verified_landmarks.json"),
+        os.path.join(BASE_DIR, "reference_data", "verified_landmarks.json"),
+    ]
+    for vl_path in vl_paths:
+        if os.path.exists(vl_path):
+            with open(vl_path, "r", encoding="utf-8") as vf:
+                vl_data = json.load(vf)
+            overrides = vl_data.get("overrides", {})
+            applied = 0
+            for b in accepted:
+                ov = overrides.get(b["id"])
+                if ov:
+                    b["name"] = ov["name"]
+                    b["hero_label"] = ov["hero_label"]
+                    b["archetype"] = ov["archetype"]
+                    b["floors"] = ov["floors"]
+                    b["floor_h"] = ov["floor_h"]
+                    b["campus_zone"] = ov.get("campus_zone", "")
+                    b["tags"] = ov.get("tags", [])
+                    applied += 1
+            print(f"Applied {applied} verified landmark overrides from {vl_path}")
+            break
+
     # Compute OBB & front direction facing nearest road for every building
     for b in accepted:
         b["obb"] = compute_obb(b["poly"])
@@ -1130,6 +1155,10 @@ def main() -> None:
             "front_dir": b["front_dir"],
             "poly": poly_to_json(b["poly"]),
         }
+        if b.get("campus_zone"):
+            entry["campus_zone"] = b["campus_zone"]
+        if b.get("tags"):
+            entry["tags"] = b["tags"]
         if "inner_cutout" in b and b["inner_cutout"] is not None:
             entry["inner_cutout"] = poly_to_json(b["inner_cutout"])
         buildings_json.append(entry)

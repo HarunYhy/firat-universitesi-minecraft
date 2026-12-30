@@ -1,0 +1,146 @@
+{
+  "source": "https://yapidb.firat.edu.tr/tr/page/31009",
+  "campus": "Rektörlük Kampüsü",
+  "buildings": [
+    {
+      "no": 1,
+      "building_name": "TIP FAKÜLTESİ-DİŞ FAKÜLTESİ",
+      "total_area_m2_str": "21.433"
+    },
+    {
+      "no": 2,
+      "building_name": "VETERİNER FAKÜLTESİ",
+      "total_area_m2_str": "23.623"
+    },
+    {
+      "no": 3,
+      "building_name": "VETERİNER FAKÜLTESİ KLİNİKLER",
+      "total_area_m2_str": "6.093"
+    },
+    {
+      "no": 4,
+      "building_name": "FEN FAKÜLTESİ VE İNSANİ VE SOSYAL BİLİMLER FAKÜLTESİ",
+      "total_area_m2_str": "28.310"
+    },
+    {
+      "no": 5,
+      "building_name": "SU ÜRÜNLERİ FAK.-İKTİSADİ VE İDARİ BİL.FAK.-SAĞLIK BİL.FAK.",
+      "total_area_m2_str": "19.044"
+    },
+    {
+      "no": 6,
+      "building_name": "TEKNOLOJİ FAKÜLTESİ",
+      "total_area_m2_str": "18.275"
+    },
+    {
+      "no": 7,
+      "building_name": "TEKNOLOJİ FAKÜLTESİ İNŞAAT ATÖLYESİ",
+      "total_area_m2_str": "2.104"
+    },
+    {
+      "no": 8,
+      "building_name": "TEKNOLOJİ FAKÜLTESİ MAKİNA ATÖLYESİ",
+      "total_area_m2_str": "2.104"
+    },
+    {
+      "no": 9,
+      "building_name": "TEKNOLOJİ FAKÜLTESİ METAL ATÖLYESİ",
+      "total_area_m2_str": "2.104"
+    },
+    {
+      "no": 10,
+      "building_name": "EĞİTİM FAKÜLTESİ A-BLOK",
+      "total_area_m2_str": "9.626"
+    },
+    {
+      "no": 11,
+      "building_name": "EĞİTİM FAKÜLTESİ B-BLOK",
+      "total_area_m2_str": "8.098"
+    },
+    {
+      "no": 12,
+      "building_name": "SPOR BİLİMLERİ FAKÜLTESİ",
+      "total_area_m2_str": "5.376"
+    },
+    {
+      "no": 13,
+      "building_name": "SAGLIK HİZMETLERİ M.Y.O VE SOSYAL BİLİMLER M.Y.O",
+      "total_area_m2_str": "8.139"
+    },
+    {
+      "no": 14,
+      "building_name": "TEKNİK BİLİMLER M.Y.O",
+      "total_area_m2_str": "13.965"
+    },
+    {
+      "no": 15,
+      "building_name": "SÜREKLİ EĞİTİM MERKEZİ-ULUSLARARASI İLİŞKİLER KOOR.",
+      "total_area_m2_str": "1.774"
+    },
+    {
+      "no": 16,
+      "building_name": "ÜNİVERSİTE EVİ",
+      "total_area_m2_str": "5.730"
+    },
+    {
+      "no": 17,
+      "building_name": "KÜTÜPHANE",
+      "total_area_m2_str": "14.247"
+    },
+    {
+      "no": 18,
+      "building_name": "ÇOK AMAÇLI SPOR SALONU",
+      "total_area_m2_str": "13.500"
+    },
+    {
+      "no": 19,
+      "building_name": "EĞİTİM UYĞULAMA VE ARAŞTIRMA HASTANESİ",
+      "total_area_m2_str": "157.646"
+    },
+    {
+      "no": 20,
+      "building_name": "REKTÖRLÜK BİNASI",
+      "total_area_m2_str": "4.092"
+    },
+    {
+      "no": 21,
+      "building_name": "DAİRE BAŞKANLIKLARI",
+      "total_area_m2_str": "5.800"
+    },
+    {
+      "no": 22,
+      "building_name": "ENERJİ MERKEZİ",
+      "total_area_m2_str": "4.147"
+    },
+    {
+      "no": 23,
+      "building_name": "MATBAA",
+      "total_area_m2_str": "681"
+    },
+    {
+      "no": 24,
+      "building_name": "REKTÖRLÜK ISI MERKEZİ-SU DEPOSU",
+      "total_area_m2_str": "2.777"
+    },
+    {
+      "no": 25,
+      "building_name": "GÜNDÜZ BAKIM EVİ",
+      "total_area_m2_str": "897"
+    },
+    {
+      "no": 26,
+      "building_name": "REKTÖRLÜK LOJMANLARI",
+      "total_area_m2_str": "21.970"
+    },
+    {
+      "no": 27,
+      "building_name": "ÇOK KATLI OTOPARK",
+      "total_area_m2_str": "16.080"
+    },
+    {
+      "no": 28,
+      "building_name": "MERKEZ LABORATUVARI",
+      "total_area_m2_str": "426"
+    }
+  ]
+}
