@@ -151,9 +151,23 @@ def _apply_micro_texture(
         elif nm in (
             "minecraft:smooth_quartz", "minecraft:white_concrete",
             "minecraft:polished_diorite", "minecraft:polished_andesite", "minecraft:light_gray_concrete",
+            "minecraft:white_terracotta", "minecraft:green_terracotta", "minecraft:red_terracotta",
         ):
             edge = (px[m] == 0) | (py[m] == 0) | (px[m] == 15) | (py[m] == 15)
-            out[m] = out[m] * np.where(edge, 0.94, 1.0)[:, None]
+            grain = (((px[m] * 5 + py[m] * 9) & 3) - 1.5) * 2.0
+            out[m] = out[m] * np.where(edge, 0.94, 1.0)[:, None] + grain[:, None]
+
+        elif nm == "minecraft:stripped_acacia_log":
+            stripe = ((px[m] % 4 == 0) | ((px[m] + py[m] * 0) % 7 == 0))
+            out[m] = out[m] * np.where(stripe, 0.90, 1.03)[:, None]
+
+        elif nm == "minecraft:blue_wool":
+            weave = (((px[m] + py[m]) & 1) * 0.05) - 0.025
+            out[m] = out[m] * (1.0 + weave)[:, None]
+
+        elif nm == "minecraft:deepslate_tile_stairs":
+            tile = (px[m] % 8 == 0) | (py[m] % 8 == 0)
+            out[m] = out[m] * np.where(tile, 0.80, 1.02)[:, None]
 
         elif nm.endswith("_leaves"):
             blotch = (((px[m] // 2) * 7 + (py[m] // 2) * 13) & 3)
@@ -620,7 +634,7 @@ def render_topdown_native_patch(x0: int, z0: int, x1: int, z1: int, title: str, 
         dr.ellipse([px - 5, pz - 5, px + 5, pz + 5], fill=(220, 38, 48), outline=(255, 255, 255), width=2)
         dr.text((px + dx_l, pz + dy_l), lbl, fill=(255, 255, 255), stroke_width=3, stroke_fill=(15, 18, 22), font=f_l)
 
-    return _stamp_banner(im, title, f"Koordinat Alani: X=[{x0}..{x1}], Z=[{z0}..{z1}] | Olcek: 1.5 blok = 1 metre")
+    return _stamp_banner(im, title, f"Koordinat Alani: X=[{x0}..{x1}], Z=[{z0}..{z1}] | Olcek: 1 blok = 1 metre (1:1)")
 
 
 def _library_interior_pole(b: dict) -> Tuple[int, int]:
@@ -662,48 +676,79 @@ def _render_job(job: dict) -> str:
 
 
 def build_jobs(scene: dict) -> List[dict]:
-    def find_b(nm: str) -> dict:
-        return next(x for x in scene["buildings"] if x["name"] == nm)
+    by_id = {x["id"]: x for x in scene["buildings"]}
+    tp_by_lbl = {t["label"]: t for t in scene["teleports"]}
 
-    b_lib = find_b("Merkez Kutuphane")
-    lib_cx, lib_cz = _library_interior_pole(b_lib)
-    b_akm = find_b("Ataturk Kultur Merkezi")
+    def b_bounds(b: dict, px: int = 40, pz: int = 40, y_pad_lo: int = 6, y_pad_hi: int = 44):
+        xs = [p[0] for p in b["poly"]]
+        zs = [p[1] for p in b["poly"]]
+        yb = int(b["y_base"])
+        return (int(min(xs)) - px, yb - y_pad_lo, int(min(zs)) - pz, int(max(xs)) + px, yb + y_pad_hi, int(max(zs)) + pz)
+
+    def tp_str(label: str) -> str:
+        t = tp_by_lbl.get(label)
+        return f"/tp @p {t['x']} {t['y']} {t['z']}" if t else ""
+
+    b_rek = by_id["ms_494"]
+    b_mosq = by_id["osm_397467731"]
+    b_lib = by_id["osm_1353144286"]
+    b_hosp = by_id["ms_1508"]
+    b_tek = by_id["ms_297"]
+    b_akm = by_id["ms_1261"]
+    b_mim = by_id["osm_1133586389"]
+    b_spor = by_id["osm_627563231"]
+
+    rek_cx, rek_cz, rek_y = b_rek["obb"]["cx"], b_rek["obb"]["cz"], int(b_rek["y_base"])
+    mos_cx, mos_cz, mos_y = b_mosq["obb"]["cx"], b_mosq["obb"]["cz"], int(b_mosq["y_base"])
+    lib_cx_o, lib_cz_o, lib_y = b_lib["obb"]["cx"], b_lib["obb"]["cz"], int(b_lib["y_base"])
+    lib_ix, lib_iz = _library_interior_pole(b_lib)
+    hos_cx, hos_cz, hos_y = b_hosp["obb"]["cx"], b_hosp["obb"]["cz"], int(b_hosp["y_base"])
+    tek_cx, tek_cz, tek_y = b_tek["obb"]["cx"], b_tek["obb"]["cz"], int(b_tek["y_base"])
+    akm_cx, akm_cz, akm_y = b_akm["obb"]["cx"], b_akm["obb"]["cz"], int(b_akm["y_base"])
+    mim_cx, mim_cz, mim_y = b_mim["obb"]["cx"], b_mim["obb"]["cz"], int(b_mim["y_base"])
+    spr_cx, spr_cz, spr_y = b_spor["obb"]["cx"], b_spor["obb"]["cz"], int(b_spor["y_base"])
+
+    arch0 = scene["arches"][0]
+    sf0 = scene["solar_farms"][0]
+    sf_cx, sf_cz, sf_y = sf0["obb"]["cx"], sf0["obb"]["cz"], int(sf0["y_base"])
+    st = scene["stadium"]
+    st_cx, st_cz, st_y = st["obb"]["cx"], st["obb"]["cz"], int(st["y_base"])
+    kp = scene["kultur_park_fountain"]
+    kp_cx, kp_cz, kp_y = kp["cx"], kp["cz"], int(kp["y"])
+
     akm_ang = b_akm["obb"]["angle"]
     ca, sa = math.cos(akm_ang), math.sin(akm_ang)
     fx, fz = b_akm["front_dir"]
     if (-sa * fx + ca * fz) < 0:
         ca, sa = -ca, -sa
-    def akm_pt(u, v, dy):
-        return (
-            b_akm["obb"]["cx"] + u * ca - v * sa,
-            b_akm["y_base"] + dy,
-            b_akm["obb"]["cz"] + u * sa + v * ca,
-        )
+
+    def akm_pt(u: float, v: float, dy: float):
+        return (akm_cx + u * ca - v * sa, akm_y + dy, akm_cz + u * sa + v * ca)
 
     jobs = [
-        # 1. Rektörlük + Portico + Flags + Teleport Hub
+        # 1. Rektörlük + 50. Yıl Anıtı + Teleport Hub
         {
             "file": "shot_01_rektorluk_meydan.png",
             "type": "single",
             "kwargs": dict(
-                box=(1370, 68, 25, 1650, 130, 165),
-                cam_pos=(1416, 102, 42),
-                look_at=(1462, 84, 114),
-                title="Rektorluk Binasi, Toren Meydani ve Isinlanma Kosku",
-                subtitle="6 sutunlu mermer portik, Turk ve Firat bayraklari, 9 dugmeli Teleport Hub  |  /tp @p 1451 76 69",
+                box=(int(rek_cx - 72), rek_y - 6, int(rek_cz - 68), int(rek_cx + 124), rek_y + 42, int(rek_cz + 52)),
+                cam_pos=(rek_cx - 42, rek_y + 22, rek_cz - 56),
+                look_at=(rek_cx + 2, rek_y + 8, rek_cz - 14),
+                title="Rektorluk Binasi, 50. Yil Aniti ve Isinlanma Kosku (1:1)",
+                subtitle=f"6 sutunlu portik, ikiz bayraklar, 50. Yil Aniti, 9 dugmeli Teleport Hub  |  {tp_str('Rektorluk')}",
                 sun_dir=(-0.40, 0.72, -0.56),
             ),
         },
-        # 2. Ana Giriş Takı
+        # 2. Ana Giriş Takı (parabolic white arch)
         {
             "file": "shot_02_ana_giris_taki.png",
             "type": "single",
             "kwargs": dict(
-                box=(1895, 66, 115, 2005, 110, 210),
-                cam_pos=(1988, 84, 178),
-                look_at=(1938, 82, 156),
-                title="Ana Giris Taki (Rektorluk Kampusu Kapisi)",
-                subtitle="Kuvars ve bordo anitsal kemer, guvenlik kulubeleri, cift seritli bulvar  |  X=1940, Y=73, Z=158",
+                box=(arch0["x"] - 42, arch0["y"] - 6, arch0["z"] - 40, arch0["x"] + 42, arch0["y"] + 28, arch0["z"] + 40),
+                cam_pos=(arch0["x"] + 26, arch0["y"] + 12, arch0["z"] + 14),
+                look_at=(arch0["x"], arch0["y"] + 6, arch0["z"]),
+                title="Ana Giris Taki (Parabolik Kemer, 1:1)",
+                subtitle=f"Beyaz beton parabolik kemer, bordo/kirmizi tabela, guvenlik kulubesi  |  X={arch0['x']}, Y={arch0['y']}, Z={arch0['z']}",
                 sun_dir=(0.45, 0.72, -0.52),
             ),
         },
@@ -712,11 +757,11 @@ def build_jobs(scene: dict) -> List[dict]:
             "file": "shot_03_murad_camii_dis.png",
             "type": "single",
             "kwargs": dict(
-                box=(870, 72, -260, 1015, 152, -105),
-                cam_pos=(1004, 128, -242),
-                look_at=(936, 98, -154),
-                title="Firat Universitesi Murad Camii ve Sadirvanli Avlu",
-                subtitle="Kursun ana kubbe, 4 yarim kubbe, cift serefeli 2 minare ve sekizgen sadirvan  |  /tp @p 987 80 -166",
+                box=(int(mos_cx - 58), mos_y - 6, int(mos_cz - 96), int(mos_cx + 62), mos_y + 56, int(mos_cz + 46)),
+                cam_pos=(mos_cx + 46, mos_y + 34, mos_cz - 86),
+                look_at=(mos_cx, mos_y + 18, mos_cz - 12),
+                title="Murad Camii ve Sadirvanli Avlu (1:1)",
+                subtitle=f"Beyaz beton, kaburgali acik mavi kubbe, 4 yarim kubbe ve 2 ince beyaz minare  |  {tp_str('Murad Camii')}",
                 sun_dir=(0.50, 0.68, -0.53),
             ),
         },
@@ -725,24 +770,24 @@ def build_jobs(scene: dict) -> List[dict]:
             "file": "shot_04_kutuphane_dis.png",
             "type": "single",
             "kwargs": dict(
-                box=(610, 74, -345, 810, 132, -165),
-                cam_pos=(795, 122, -330),
-                look_at=(696, 92, -248),
-                title="Merkez Kutuphane Binasi",
-                subtitle="L-planli cam giydirme cephe, bordo giris sacagi ve merkezi cam tavan  |  /tp @p 756 83 -292",
+                box=b_bounds(b_lib, px=56, pz=56, y_pad_hi=38),
+                cam_pos=(lib_cx_o + 66, lib_y + 28, lib_cz_o - 62),
+                look_at=(lib_cx_o, lib_y + 10, lib_cz_o),
+                title="Merkez Kutuphane Binasi (1:1)",
+                subtitle=f"Beyaz cerceve, dikey akasya ahsap gunes kiricilar, kirmizi parapet  |  {tp_str('Kutuphane')}",
                 sun_dir=(0.52, 0.72, -0.46),
             ),
         },
-        # 5. Fırat Üniversitesi Hastanesi + Helipad + Acil Servis
+        # 5. Fırat Üniversitesi Hastanesi + Helipad + Acil Servis + open parking lot (ms_1205 removed!)
         {
             "file": "shot_05_hastane_helipad.png",
             "type": "single",
             "kwargs": dict(
-                box=(1735, 72, -685, 2095, 190, -280),
-                cam_pos=(1748, 178, -320),
-                look_at=(1920, 102, -552),
-                title="Firat Universitesi Hastanesi ve Tip Kompleksi",
-                subtitle="7 katli beyaz-mavi hastane bloklari, Acil Servis girisi ve cati Helipad (H)  |  /tp @p 1813 82 -462",
+                box=b_bounds(b_hosp, px=115, pz=95, y_pad_hi=88),
+                cam_pos=(hos_cx - 125, hos_y + 74, hos_cz + 92),
+                look_at=(hos_cx, hos_y + 16, hos_cz - 4),
+                title="Firat Universitesi Hastanesi ve Tip Kompleksi (1:1)",
+                subtitle=f"Krem/adacayi yesili grid cephe, Helipad (H), Acil Servis, acik otopark  |  {tp_str('Hastane')}",
                 sun_dir=(-0.45, 0.74, 0.48),
                 max_steps=640,
             ),
@@ -752,20 +797,20 @@ def build_jobs(scene: dict) -> List[dict]:
             "file": "shot_06_teknokent_ges.png",
             "type": "duo",
             "top": dict(
-                box=(-1880, 112, -630, -1630, 175, -455),
-                cam_pos=(-1665, 160, -472),
-                look_at=(-1758, 132, -568),
-                title="Firat Teknokent ve Ar-Ge Yerleskesi",
-                subtitle="Antrasit-cam cepheler, isikli dikey paneller ve cati gunes panelleri  |  /tp @p -1759 125 -530",
+                box=b_bounds(b_tek, px=78, pz=72, y_pad_hi=42),
+                cam_pos=(tek_cx + 62, tek_y + 32, tek_cz + 60),
+                look_at=(tek_cx, tek_y + 10, tek_cz),
+                title="Firat Teknokent ve Ar-Ge Yerleskesi (1:1)",
+                subtitle=f"Modern antrasit-cam cepheler ve Ar-Ge kompleksi  |  {tp_str('Teknokent')}",
                 width=960, height=440,
                 sun_dir=(0.45, 0.70, 0.55),
             ),
             "bottom": dict(
-                box=(-880, 100, -595, -565, 145, -365),
-                cam_pos=(-590, 140, -395),
-                look_at=(-720, 110, -486),
-                title="Kampus Gunes Enerji Santrali (GES)",
-                subtitle="Guney yonlu egimli fotovoltaik panel dizileri ve cevre citleri  |  X=-719, Y=109, Z=-486",
+                box=(int(sf_cx - 115), sf_y - 6, int(sf_cz - 82), int(sf_cx + 115), sf_y + 42, int(sf_cz + 82)),
+                cam_pos=(sf_cx + 96, sf_y + 34, sf_cz + 68),
+                look_at=(sf_cx, sf_y + 4, sf_cz),
+                title="Kampus Gunes Enerji Santrali (GES, 1:1)",
+                subtitle=f"Guney yonlu egimli fotovoltaik panel dizileri  |  X={int(sf_cx)}, Y={sf_y}, Z={int(sf_cz)}",
                 width=960, height=440,
                 sun_dir=(0.42, 0.74, 0.52),
             ),
@@ -775,20 +820,20 @@ def build_jobs(scene: dict) -> List[dict]:
             "file": "shot_07_muhendislik_mimarlik.png",
             "type": "duo",
             "top": dict(
-                box=(-285, 68, 700, -90, 128, 880),
-                cam_pos=(-258, 110, 718),
-                look_at=(-173, 86, 796),
-                title="Ataturk Kultur Merkezi (Dis Cephe)",
-                subtitle="Dikey beyaz tas kanatlar, genis cam fuaye ve bordo sacak  |  /tp @p -206 80 751",
+                box=b_bounds(b_akm, px=56, pz=52, y_pad_hi=34),
+                cam_pos=(akm_cx - 56, akm_y + 24, akm_cz - 52),
+                look_at=(akm_cx, akm_y + 8, akm_cz),
+                title="Ataturk Kultur Merkezi (Dis Cephe, 1:1)",
+                subtitle=f"Dikey beyaz kanatlar, cam fuaye ve bordo sacak  |  {tp_str('Ataturk KM')}",
                 width=960, height=440,
                 sun_dir=(-0.48, 0.70, -0.52),
             ),
             "bottom": dict(
-                box=(40, 68, 470, 390, 138, 790),
-                cam_pos=(60, 132, 510),
-                look_at=(222, 84, 635),
-                title="Mimarlik Fakultesi ve Muhendislik Yerleskesi",
-                subtitle="Modern beton-cam atolye mimarisi ve cati aydinlatmalari  |  /tp @p 120 76 585",
+                box=b_bounds(b_mim, px=105, pz=68, y_pad_hi=46),
+                cam_pos=(mim_cx - 108, mim_y + 34, mim_cz - 48),
+                look_at=(mim_cx, mim_y + 10, mim_cz),
+                title="Mimarlik Fakultesi ve Muhendislik Yerleskesi (1:1)",
+                subtitle=f"Kirmizi terracotta / mavi cam giris kulesi, beyaz prekast kaburgalar  |  {tp_str('Mimarlik')}",
                 width=960, height=440,
                 sun_dir=(-0.50, 0.72, -0.48),
                 max_steps=600,
@@ -799,35 +844,35 @@ def build_jobs(scene: dict) -> List[dict]:
             "file": "shot_08_spor_stadyum.png",
             "type": "duo",
             "top": dict(
-                box=(285, 80, -855, 530, 148, -625),
-                cam_pos=(515, 138, -640),
-                look_at=(390, 98, -756),
-                title="Cok Amacli Spor Salonu",
-                subtitle="Bordo kirisli tonoz cati, ust serit camlar ve genis otopark  |  /tp @p 489 89 -706",
+                box=b_bounds(b_spor, px=58, pz=58, y_pad_hi=44),
+                cam_pos=(spr_cx + 76, spr_y + 34, spr_cz + 68),
+                look_at=(spr_cx, spr_y + 10, spr_cz),
+                title="Cok Amacli Spor Salonu (1:1)",
+                subtitle=f"Gumus tonozlu cati, mavi ust kusak ve gri cerceveler  |  {tp_str('Spor Salonu')}",
                 width=960, height=440,
                 sun_dir=(0.50, 0.72, 0.48),
             ),
             "bottom": dict(
-                box=(-1090, 74, 690, -720, 160, 1030),
-                cam_pos=(-748, 152, 1008),
-                look_at=(-918, 86, 856),
-                title="Kampus Stadyumu ve Atletizm Pisti",
-                subtitle="Kirmizi kosu pisti, cizgili cim saha, kapali tribun ve projektor kuleleri  |  X=-918, Y=81, Z=858",
+                box=(int(st_cx - 118), st_y - 6, int(st_cz - 106), int(st_cx + 122), st_y + 62, int(st_cz + 106)),
+                cam_pos=(st_cx + 112, st_y + 52, st_cz + 94),
+                look_at=(st_cx, st_y + 4, st_cz),
+                title="Kampus Stadyumu ve Atletizm Pisti (1:1)",
+                subtitle=f"Terracotta kosu pisti, cizgili cim saha, 6 kademeli tribun  |  X={int(st_cx)}, Y={st_y}, Z={int(st_cz)}",
                 width=960, height=440,
                 sun_dir=(0.48, 0.70, 0.52),
                 max_steps=600,
             ),
         },
-        # 9. Kültür Park + Fen Fakültesi
+        # 9. Kültür Park
         {
             "file": "shot_09_kultur_park.png",
             "type": "single",
             "kwargs": dict(
-                box=(1340, 72, -370, 1595, 128, -110),
-                cam_pos=(1578, 114, -126),
-                look_at=(1482, 82, -214),
-                title="Kultur Park Sus Havuzu, Cardaklar ve Agaclandirma",
-                subtitle="Ortada aydinlatmali fiskiye, 4 ahsap cardak, granit yollar ve Elazig agaclari  |  X=1499, Y=78, Z=-197",
+                box=(kp_cx - 58, kp_y - 4, kp_cz - 52, kp_cx + 58, kp_y + 32, kp_cz + 58),
+                cam_pos=(kp_cx + 42, kp_y + 22, kp_cz + 46),
+                look_at=(kp_cx, kp_y + 2, kp_cz),
+                title="Kultur Park Sus Havuzu ve Cardaklar (1:1)",
+                subtitle=f"Aydinlatmali fiskiye, 4 ahsap cardak, giris taki ve agaclar  |  X={kp_cx}, Y={kp_y}, Z={kp_cz}",
                 sun_dir=(0.48, 0.72, 0.50),
             ),
         },
@@ -836,30 +881,30 @@ def build_jobs(scene: dict) -> List[dict]:
             "file": "shot_10_ic_rektorluk.png",
             "type": "single",
             "kwargs": dict(
-                box=(1395, 74, 100, 1525, 104, 138),
-                cam_pos=(1447, 78.5, 108),
-                look_at=(1462, 81.0, 126),
-                title="Ic Mekan — Rektorluk Binasi Atriyumu",
-                subtitle="Mermer zemin, kirmizi hali yolu, karsilama bankosu, avize ve cift katli bosluk",
+                box=(int(rek_cx - 46), rek_y, int(rek_cz - 14), int(rek_cx + 46), rek_y + 24, int(rek_cz + 14)),
+                cam_pos=(rek_cx - 12, rek_y + 4.0, rek_cz - 2.0),
+                look_at=(rek_cx + 12, rek_y + 5.0, rek_cz + 3.0),
+                title="Ic Mekan — Rektorluk Binasi Atriyumu (1:1)",
+                subtitle="Mermer zemin, kirmizi hali yolu, karsilama bankosu ve avize",
                 fov_deg=74.0,
                 interior=True,
-                ambient_boost=0.06,
+                ambient_boost=0.07,
                 max_steps=120,
             ),
         },
-        # 11. Interior — Murad Camii Harim (realistic player eye height looking up under chandelier!)
+        # 11. Interior — Murad Camii Harim
         {
             "file": "shot_11_ic_murad_camii.png",
             "type": "single",
             "kwargs": dict(
-                box=(908, 78, -174, 965, 130, -124),
-                cam_pos=(936, 81.8, -166),
-                look_at=(935, 84.5, -135),
-                title="Ic Mekan — Murad Camii Harim Alani",
-                subtitle="Turkuaz-altin saflar, altin mihrap, ahsap minber, aski avize ve vitray pencereler",
-                fov_deg=76.0,
+                box=(int(mos_cx - 22), mos_y, int(mos_cz - 20), int(mos_cx + 22), mos_y + 38, int(mos_cz + 20)),
+                cam_pos=(mos_cx - 7.0, mos_y + 2.8, mos_cz - 9.0),
+                look_at=(mos_cx + 1.0, mos_y + 6.5, mos_cz + 11.0),
+                title="Ic Mekan — Murad Camii Harim Alani (1:1)",
+                subtitle="Turkuaz-altin saflar, altin mihrap, ahsap minber ve acik mavi kaburgali kubbe",
+                fov_deg=78.0,
                 interior=True,
-                ambient_boost=0.05,
+                ambient_boost=0.06,
                 max_steps=120,
             ),
         },
@@ -868,14 +913,14 @@ def build_jobs(scene: dict) -> List[dict]:
             "file": "shot_12_ic_kutuphane.png",
             "type": "single",
             "kwargs": dict(
-                box=(644, 80, -310, 752, 114, -195),
-                cam_pos=(lib_cx - 7.5, 86.0, lib_cz - 7.5),
-                look_at=(lib_cx + 4.0, 88.5, lib_cz + 5.0),
-                title="Ic Mekan — Merkez Kutuphane Atriyumu ve Kitapliklar",
-                subtitle="4 katli isikli okuma atriyumu, fenerli calisma masalari, cam balkonlar ve kitaplik raflari",
+                box=b_bounds(b_lib, px=6, pz=6, y_pad_lo=0, y_pad_hi=26),
+                cam_pos=(lib_ix - 5.5, lib_y + 4.5, lib_iz - 5.5),
+                look_at=(lib_ix + 3.5, lib_y + 7.5, lib_iz + 4.0),
+                title="Ic Mekan — Merkez Kutuphane Atriyumu (1:1)",
+                subtitle="Kirmizi egimli danisma bankosu, 4 katli okuma atriyumu ve kitaplik raflari",
                 fov_deg=75.0,
                 interior=True,
-                ambient_boost=0.06,
+                ambient_boost=0.07,
                 max_steps=140,
             ),
         },
@@ -884,41 +929,41 @@ def build_jobs(scene: dict) -> List[dict]:
             "file": "shot_13_ic_akm_spor.png",
             "type": "duo",
             "top": dict(
-                box=(-232, 76, 758, -128, 102, 842),
-                cam_pos=akm_pt(0.0, 18.0, 13.0),
-                look_at=akm_pt(0.0, -14.0, 5.0),
-                title="Ic Mekan — Ataturk Kultur Merkezi Konferans Salonu",
-                subtitle="9 kademeli kirmizi koltuk sirasi, orta hali koridor, ahsap sahne ve kadife perdeler",
+                box=b_bounds(b_akm, px=4, pz=4, y_pad_lo=0, y_pad_hi=20),
+                cam_pos=akm_pt(0.0, 9.0, 10.6),
+                look_at=akm_pt(0.0, -10.0, 4.0),
+                title="Ic Mekan — Ataturk Kultur Merkezi Konferans Salonu (1:1)",
+                subtitle="7 kademeli koyu antrasit koltuklar, mavi sahne perdesi ve Turk bayragi",
                 width=960, height=440,
-                fov_deg=74.0,
+                fov_deg=75.0,
                 interior=True,
-                ambient_boost=0.08,
+                ambient_boost=0.09,
                 max_steps=120,
             ),
             "bottom": dict(
-                box=(314, 86, -830, 464, 124, -680),
-                cam_pos=(352, 101.0, -778),
-                look_at=(388, 95.0, -754),
-                title="Ic Mekan — Cok Amacli Spor Salonu Arenasi",
-                subtitle="Genis ahsap basketbol sahasi, 8 kademeli bordo-beyaz tribunler ve asili skorboard",
+                box=b_bounds(b_spor, px=4, pz=4, y_pad_lo=0, y_pad_hi=24),
+                cam_pos=(spr_cx - 18.0, spr_y + 10.0, spr_cz - 14.0),
+                look_at=(spr_cx + 6.0, spr_y + 3.0, spr_cz + 6.0),
+                title="Ic Mekan — Cok Amacli Spor Salonu Arenasi (1:1)",
+                subtitle="Basketbol parke sahasi, 6 kademeli mavi-gri tribunler ve skorboard",
                 width=960, height=440,
-                fov_deg=74.0,
+                fov_deg=75.0,
                 interior=True,
-                ambient_boost=0.08,
+                ambient_boost=0.09,
                 max_steps=160,
             ),
         },
-        # 14. Native 1:1 zoomed East + West campus aerial maps (clean label margins)
+        # 14. Native 1:1 zoomed East + West campus aerial maps
         {
             "file": "shot_14_zoomed_maps.png",
             "type": "maps",
             "east": (
-                260, -860, 2240, 280,
-                "Yakin Plan — Dogu ve Merkez Yerleske (1:1 Blok Cozunurlugu)",
+                150, -600, 1520, 220,
+                "Yakin Plan — Dogu ve Merkez Yerleske (1:1 Gercek Olcek)",
                 scene,
             ),
             "west": (
-                -1900, -640, 520, 1150,
+                -1480, -520, 350, 780,
                 "Yakin Plan — Bati ve Guney Yerleske (Teknokent, GES, Muhendislik, Stadyum)",
                 scene,
             ),
@@ -934,7 +979,6 @@ def main() -> None:
         scene = json.load(f)
 
     jobs = build_jobs(scene)
-    # Allow selective re-render by filename via CLI args
     if len(sys.argv) > 1:
         wanted = set(sys.argv[1:])
         jobs = [j for j in jobs if j["file"] in wanted]

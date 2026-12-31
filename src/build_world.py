@@ -143,10 +143,13 @@ def make_world_icon(scene: dict, out_path: str) -> None:
 
 def write_readme_tr(scene: dict, out_path: str) -> None:
     sp = scene["spawn"]
+    b = scene["bounds"]
+    n_bldg = len(scene["buildings"])
+    n_reg = ((b["x_max"] // 512) - (b["x_min"] // 512) + 1) * ((b["z_max"] // 512) - (b["z_min"] // 512) + 1)
     lines = [
         "# Fırat Üniversitesi — Minecraft Java Edition Dünyası (1.20.4 / 1.21+)",
         "",
-        "Elazığ **Fırat Üniversitesi** ana yerleşkesinin (Rektörlük, Mühendislik, Tıp Fakültesi / Hastanesi, Fırat Teknokent) gerçek OpenStreetMap + Microsoft Building Footprints verileri ve Copernicus DEM topografyası kullanılarak **1.5:1 büyütülmüş ölçekte** (1 metre = 1.5 blok) üretilmiş hazır Minecraft dünyasıdır.",
+        f"Elazığ **Fırat Üniversitesi** ana yerleşkesinin (Rektörlük, Mühendislik, Tıp Fakültesi / Hastanesi, Fırat Teknokent) gerçek OpenStreetMap + Microsoft Building Footprints, Copernicus DEM ve **81 doğrulanmış fotoğraf/video karesi + ESRI uydu renk analizi** kullanılarak **1:1 gerçek ölçekte** (1 metre = 1 blok, `{b['w']} × {b['d']}` blok, `{n_reg}` bölge) üretilmiş hazır Minecraft dünyasıdır.",
         "",
         "## Kurulum",
         "1. `Firat_Universitesi_MC_1_20_4.zip` dosyasını çıkarın.",
@@ -154,21 +157,21 @@ def write_readme_tr(scene: dict, out_path: str) -> None:
         "   - Windows: `%APPDATA%\\.minecraft\\saves\\`",
         "   - macOS: `~/Library/Application Support/minecraft/saves/`",
         "   - Linux: `~/.minecraft/saves/`",
-        "3. Minecraft Java Edition (**1.20.4** veya **1.21+**) açıp Tek Oyunculu listesinden **Firat Universitesi (1.5x)** dünyasına girin.",
+        "3. Minecraft Java Edition (**1.20.4** veya **1.21+**) açıp Tek Oyunculu listesinden **Firat Universitesi (1:1)** dünyasına girin.",
         "",
         "## Özellikler",
-        "- **351 gerçek kampüs binası** (OSM + Microsoft Building Footprints)",
-        "- **1.5:1 ölçek**: Pencere çerçeveleri, sütunlar, saçaklar, cephe kabartmaları ve iç mekânlar net görünür",
-        "- **Hafif eğimli gerçek Elazığ topografyası** (sınır kenarlarında `Y=63` düz dünyaya sıfır uçurumla geçiş)",
+        f"- **{n_bldg} gerçek kampüs binası** (OSM + Microsoft Building Footprints; otopark artefaktı `ms_1205` kaldırılıp otopark yüzeyine çevrildi)",
+        "- **1:1 gerçek ölçek (1 metre = 1 blok)**: Gerçek mesafeler, cadde genişlikleri ve bina oranları",
+        "- **Doğrulanmış gerçek renk paletleri**: 81 saha/video görseli, 32 mimari profil ve ESRI `z=16` uydu çatı RGB örneklemesiyle blok seçimi",
+        "- **Hafif eğimli gerçek Elazığ topografyası** (sınır kenarlarında `Y=63` düz dünyaya yumuşak geçiş)",
         "- **Gezilebilir iç mekânlı simge yapılar**:",
-        "  - Rektörlük Binası (6 sütunlu portik, bayrak direkleri, avize, Senato Salonu)",
-        "  - Merkez Kütüphane (cam atriyum, kitaplıklar, çalışma masaları)",
-        "  - Murad Camii & Avlusu (kubbe, 4 yarım kubbe, 2 uzun minare, şadırvan, halı, mihrap, minber)",
-        "  - Atatürk Kültür Merkezi (788 kişilik eğimli konferans salonu & sahne)",
-        "  - Fırat Üniversitesi Hastanesi & Tıp Fakültesi (çok bloklu kuleler, cam köprü, ACİL SERVİS, çatı Helipad `H`)",
-        "  - Fırat Teknokent (modern koyu gri/cam Ar-Ge binaları, güneş panelleri)",
-        "  - Çok Amaçlı Spor Salonu (tonozlu çatı, kapalı basketbol sahası, tribünler, skorboard)",
-        "  - Stadyum, açık spor sahaları, Güneş Enerji Santrali, Kültür Park süs havuzu & çardaklar, 29 gerçek otobüs durağı, 2 kampüs giriş takı",
+        "  - Rektörlük Binası (6 sütunlu portik, ikiz bayrak direkleri, avize, Senato Salonu) ve **50. Yıl Anıtı**",
+        "  - Merkez Kütüphane (beyaz çerçeve, dikey ahşap güneş kırıcılar, kırmızı parapet & resepsiyon, 4 katlı atriyum)",
+        "  - Murad Camii & Avlusu (beyaz beton, beyaz kaburgalı **açık mavi kubbe**, 4 yarım kubbe, 2 ince beyaz minare, şadırvan)",
+        "  - Atatürk Kültür Merkezi (yenilenmiş koyu antrasit eğimli koltuklar, mavi sahne perdesi & Türk bayrağı)",
+        "  - Fırat Üniversitesi Hastanesi & Tıp Fakültesi (krem & adaçayı yeşili grid cephe, terracotta vurgular, ACİL SERVİS, çatı Helipad `H`)",
+        "  - Mimarlık Fakültesi (kırmızı terracotta / mavi cam kule), Eğitim A Blok & Eczacılık (adaçayı yeşili cephe & bordo/kırmızı vurgular), Veteriner Anatomi Müzesi",
+        "  - Fırat Teknokent, Çok Amaçlı Spor Salonu (gümüş tonozlu çatı, mavi üst kuşak), Stadyum, kırmızı-yeşil basketbol sahaları, Güneş Enerji Santrali, Kültür Park, 29 otobüs durağı, 2 parabolik kampüs giriş takı",
         "- **Hızlı Işınlanma Panosu**: Doğuş noktasının (`Rektörlük Meydanı`) hemen yanında 9 düğmeli ışınlanma köşkü ve her simge yapıda `Merkeze Dön` düğmesi.",
         "",
         "## Işınlanma Koordinatları (`/tp`)",
@@ -183,7 +186,7 @@ def write_readme_tr(scene: dict, out_path: str) -> None:
         f"Başlangıç (Spawn) noktası: `{sp['x']}, {sp['y']}, {sp['z']}` (Kreatif mod, Barışçıl, sabah ışığı sabit).",
         "",
         "---",
-        "Veri kaynakları: © OpenStreetMap katkıda bulunanlar (ODbL), Microsoft Global ML Building Footprints, Copernicus DEM (Open-Meteo).",
+        "Veri kaynakları: © OpenStreetMap katkıda bulunanlar (ODbL), Microsoft Global ML Building Footprints, Copernicus DEM (Open-Meteo), ESRI World Imagery.",
     ])
     with open(out_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
@@ -223,7 +226,7 @@ def main() -> None:
     sp = scene["spawn"]
     build_level_dat(
         os.path.join(WORLD_DIR, "level.dat"),
-        "Firat Universitesi (1.5x)",
+        "Firat Universitesi (1:1)",
         sp["x"], sp["y"], sp["z"],
         float(sp.get("yaw", 0.0)),
     )
